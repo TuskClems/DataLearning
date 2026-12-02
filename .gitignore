@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large binary model caches (re-generated via train_ui_models.py)
+models/*.joblib
+
+# Oversized raw/intermediate CSVs (>5 MB) to keep repo fast & lightweight
+dataset.csv
+cleaned_300k_graduates.csv
+student_career_success_dataset.csv
+cleaned_50k_career_success.csv
+cleaned_graduate_data_35k.csv
+cleaned_graduate_data.csv
+cleaned_student_employability_ph.csv
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

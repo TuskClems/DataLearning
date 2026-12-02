@@ -1,0 +1,324 @@
+Current Study,Age Group,Gender,University Type,Field,CGPA,Employment Status,Job Search Time,Skill Type,Internship,Job Platform,Unemployment Reason,Experience Requirement,Support,Education System,location,wkly_dev_skill
+BSc In CSE,23-26,Male,Private,cse,3.61-4.00,yes,6_12_months,programming,none,linkedin,lack_skills,yes,training,yes,dhaka_metro_politan,4-7
+BSc in CSE,23-26,Male,Private,cse,2.50-3.00,no,less_6_months,communication,none,bdjobs,lack_skills,yes,internship,yes,rural_area,0
+BSc in CSE,23-26,Male,International,cse,3.31-3.60,no,less_6_months,business_logic,1-3,linkedin,lack_jobs,yes,training,no,rural_area,1-3
+BSc in CSE,27-30,Male,National,cse,2.50-3.00,no,less_6_months,marketing,none,linkedin,lack_skills,yes,internship,no,district_town,0
+BSc in CSE,23-26,Male,Private,cse,3.61-4.00,yes,6_12_months,marketing,none,linkedin,lack_skills,yes,training,yes,dhaka_metro_politan,1-3
+BSc in CSE,18-22,Female,Private,cse,3.01-3.30,no,less_6_months,communication,none,network,experience_required,no,internship,yes,dhaka_metro_politan,4-7
+BSc in CSE,27-30,Female,National,cse,3.31-3.60,no,less_6_months,communication,none,linkedin,lack_jobs,yes,training,no,dhaka_metro_politan,1-3
+BSc in CSE,23-26,Male,Private,cse,3.01-3.30,no,less_6_months,none,none,bdjobs,education_mismatch,yes,internship,no,rural_area,8-10
+BSc in CSE,18-22,Female,Private,cse,3.01-3.30,no,less_6_months,design,none,linkedin,experience_required,yes,internship,no,dhaka_metro_politan,4-7
+BSc in CSE,23-26,Male,International,cse,3.01-3.30,no,6_12_months,design,1-3,bdjobs,lack_jobs,no,internship,no,dhaka_metro_politan,1-3
+BSc in CSE,23-26,Female,International,cse,3.31-3.60,yes,1_2_years,business_logic,3-6,facebook,lack_jobs,yes,internship,no,rural_area,4-7
+BSc in CSE,23-26,Female,Private,cse,3.31-3.60,no,2_plus_years,design,3-6,linkedin,lack_jobs,yes,training,no,district_town,8-10
+BSc in CE,27-30,Male,International,engineering,3.61-4.00,no,6_12_months,none,3-6,network,experience_required,yes,internship,no,rural_area,4-7
+BSc in CE,23-26,Male,Private,engineering,3.61-4.00,yes,6_12_months,business_logic,3-6,bdjobs,lack_jobs,no,career_guidance,no,dhaka_metro_politan,1-3
+BSc in CE,27-30,Male,Private,engineering,3.01-3.30,no,6_12_months,none,3-6,bdjobs,experience_required,yes,internship,no,dhaka_metro_politan,1-3
+BSc in CE,27-30,Male,Private,engineering,3.61-4.00,no,less_6_months,communication,6_more,bdjobs,lack_jobs,yes,career_guidance,no,dhaka_metro_politan,4-7
+Masters,27-30,Male,Private,engineering,3.31-3.60,yes,less_6_months,communication,1-3,bdjobs,education_mismatch,yes,training,yes,dhaka_metro_politan,4-7
+BSc in CE,30+,Male,Private,engineering,2.50-3.00,yes,less_6_months,communication,1-3,bdjobs,lack_jobs,yes,training,no,dhaka_metro_politan,4-7
+BSc in CSE,23-26,Male,International,cse,3.31-3.60,no,6_12_months,marketing,none,linkedin,lack_skills,yes,training,no,dhaka_metro_politan,1-3
+BBA,27-30,Male,National,business,3.31-3.60,no,1_2_years,marketing,3-6,linkedin,lack_jobs,no,training,yes,rural_area,8-10
+BSc in CE,27-30,Male,Private,engineering,3.01-3.30,no,6_12_months,communication,none,bdjobs,lack_skills,yes,internship,no,district_town,1-3
+Masters,27-30,Male,Public,cse,3.61-4.00,yes,1_2_years,programming,none,linkedin,lack_jobs,yes,career_guidance,no,other_divisional_city,4-7
+Masters,30+,Female,National,arts,2.50-3.00,no,2_plus_years,none,6_more,bdjobs,education_mismatch,yes,training,yes,rural_area,1-3
+BSc in CSE,27-30,Male,Private,cse,3.01-3.30,no,less_6_months,none,1-3,bdjobs,experience_required,yes,internship,not_sure,dhaka_metro_politan,4-7
+BSc in CSE,23-26,Male,Private,cse,3.31-3.60,part_time,6_12_months,programming,none,linkedin,lack_skills,yes,internship,yes,rural_area,0
+BSc in CE,18-22,Male,Private,cse,3.01-3.30,no,less_6_months,communication,1-3,bdjobs,experience_required,yes,training,not_sure,district_town,0
+BSc in CSE,18-22,Female,Private,cse,3.01-3.30,no,less_6_months,communication,1-3,linkedin,experience_required,no,training,not_sure,district_town,1-3
+BSc in CSE,23-26,Female,Private,cse,3.31-3.60,no,less_6_months,none,none,facebook,lack_skills,no,training,not_sure,dhaka_metro_politan,1-3
+BSc in CSE,18-22,Female,Public,cse,3.01-3.30,no,less_6_months,design,none,linkedin,experience_required,yes,internship,no,dhaka_metro_politan,1-3
+BSc in EEE,23-26,Female,Public,engineering,3.01-3.30,no,less_6_months,communication,none,linkedin,education_mismatch,yes,internship,not_sure,dhaka_metro_politan,1-3
+BSc in CSE,27-30,Male,Private,cse,3.01-3.30,no,6_12_months,design,3-6,bdjobs,experience_required,yes,internship,no,dhaka_metro_politan,1-3
+BSc in CSE,23-26,Male,Private,cse,3.01-3.30,yes,2_plus_years,programming,6_more,linkedin,lack_skills,yes,training,no,district_town,1-3
+BSc in CSE,23-26,Male,Private,cse,2.50-3.00,yes,less_6_months,design,none,network,education_mismatch,yes,internship,yes,district_town,1-3
+BSc in CSE,27-30,Male,Private,cse,3.31-3.60,yes,6_12_months,programming,3-6,linkedin,lack_jobs,yes,training,no,dhaka_metro_politan,1-3
+BSc in CSE,23-26,Male,Private,cse,3.31-3.60,yes,less_6_months,communication,3-6,network,experience_required,no,government_programs,yes,dhaka_metro_politan,4-7
+BSc in CSE,23-26,Male,Private,cse,3.01-3.30,yes,1_2_years,programming,3-6,network,lack_skills,yes,training,yes,dhaka_metro_politan,8-10
+BSc in CSE,23-26,Male,Private,cse,2.50-3.00,part_time,less_6_months,business_logic,6_more,bdjobs,lack_skills,yes,internship,yes,dhaka_metro_politan,1-3
+BSc in CSE,27-30,Male,Private,cse,2.50-3.00,yes,less_6_months,business_logic,1-3,linkedin,lack_jobs,no,training,yes,dhaka_metro_politan,4-7
+BSc in CSE,23-26,Female,Private,cse,2.50-3.00,yes,less_6_months,design,1-3,bdjobs,lack_skills,no,training,no,dhaka_metro_politan,4-7
+BSc in CSE,23-26,Female,Private,cse,3.31-3.60,yes,6_12_months,communication,none,network,lack_jobs,yes,internship,no,dhaka_metro_politan,1-3
+BSc in CSE,23-26,Male,Private,cse,3.01-3.30,yes,less_6_months,programming,1-3,linkedin,education_mismatch,no,internship,no,dhaka_metro_politan,1-3
+BSc in CSE,23-26,Male,Private,cse,3.01-3.30,no,less_6_months,programming,6_more,bdjobs,lack_skills,yes,internship,no,dhaka_metro_politan,1-3
+BBA,23-26,Female,Private,business,3.01-3.30,yes,1_2_years,business_logic,1-3,linkedin,experience_required,yes,training,no,district_town,0
+BSc in CSE,23-26,Male,Private,cse,3.61-4.00,yes,1_2_years,programming,1-3,bdjobs,lack_skills,no,training,no,dhaka_metro_politan,1-3
+BBA,23-26,Male,National,business,3.01-3.30,no,1_2_years,business_logic,none,network,education_mismatch,yes,internship,no,dhaka_metro_politan,1-3
+BSc in CSE,27-30,Male,International,engineering,3.01-3.30,no,2_plus_years,none,none,facebook,lack_skills,yes,career_guidance,no,dhaka_metro_politan,1-3
+BSc in Textile,23-26,Female,Private,engineering,3.31-3.60,no,6_12_months,communication,none,linkedin,experience_required,yes,government_programs,no,dhaka_metro_politan,4-7
+BBA,23-26,Female,National,business,3.31-3.60,part_time,1_2_years,business_logic,1-3,network,lack_jobs,yes,training,no,dhaka_metro_politan,1-3
+LL.B,27-30,Female,Private,arts,3.31-3.60,no,6_12_months,none,none,network,lack_skills,yes,training,no,district_town,1-3
+BBA,30+,Female,Public,business,2.50-3.00,no,less_6_months,none,none,network,experience_required,yes,government_programs,not_sure,dhaka_metro_politan,0
+BBA,30+,Female,Public,business,3.31-3.60,no,less_6_months,business_logic,none,network,experience_required,yes,government_programs,not_sure,dhaka_metro_politan,4-7
+BBA,27-30,Female,National,business,3.31-3.60,part_time,less_6_months,business_logic,none,network,education_mismatch,yes,government_programs,no,district_town,4-7
+BSc in Textile,23-26,Female,International,engineering,3.31-3.60,part_time,6_12_months,marketing,none,network,experience_required,yes,career_guidance,not_sure,other_divisional_city,4-7
+BSC in EEE,27-30,Female,Private,engineering,3.61-4.00,yes,1_2_years,communication,1-3,linkedin,education_mismatch,yes,internship,not_sure,other_divisional_city,0
+LL.B,23-26,Female,Private,arts,3.31-3.60,part_time,1_2_years,communication,none,linkedin,experience_required,yes,internship,not_sure,other_divisional_city,4-7
+BSc in CE,27-30,Female,Private,engineering,3.31-3.60,no,6_12_months,none,none,facebook,lack_jobs,no,career_guidance,no,district_town,4-7
+BSC in EEE,18-22,Female,Private,engineering,3.01-3.30,no,less_6_months,none,none,network,education_mismatch,yes,internship,not_sure,district_town,4-7
+BSc in EEE,23-26,Male,Private,engineering,3.01-3.30,no,less_6_months,communication,1-3,bdjobs,lack_jobs,yes,internship,yes,dhaka_metro_politan,8-10
+BA in English,23-26,Male,Private,arts,3.61-4.00,yes,1_2_years,communication,none,facebook,education_mismatch,yes,training,yes,district_town,4-7
+BSc in CSE,27-30,Male,Public,cse,3.01-3.30,yes,1_2_years,programming,6_more,bdjobs,experience_required,yes,training,yes,district_town,4-7
+BA in English,27-30,Male,Private,arts,2.50-3.00,yes,less_6_months,design,none,facebook,lack_jobs,yes,government_programs,no,dhaka_metro_politan,1-3
+MSS,27-30,Male,National,arts,3.01-3.30,yes,2_plus_years,marketing,1-3,facebook,lack_skills,yes,training,no,district_town,0
+BSc in CSE,23-26,Male,National,other,3.31-3.60,yes,less_6_months,design,none,network,lack_skills,no,career_guidance,no,dhaka_metro_politan,0
+MBA,27-30,Male,National,business,2.50-3.00,yes,less_6_months,design,1-3,linkedin,lack_skills,no,training,no,dhaka_metro_politan,0
+BSc in CSE,23-26,Male,Private,cse,3.31-3.60,yes,less_6_months,none,3-6,network,lack_skills,yes,internship,no,dhaka_metro_politan,1-3
+BSc in CSE,23-26,Male,Private,cse,3.01-3.30,part_time,6_12_months,none,1-3,bdjobs,education_mismatch,yes,training,not_sure,dhaka_metro_politan,0
+BBA,18-22,Male,Public,business,3.31-3.60,part_time,1_2_years,design,3-6,linkedin,experience_required,yes,career_guidance,yes,dhaka_metro_politan,1-3
+BBA,30+,Male,Private,business,2.50-3.00,yes,less_6_months,marketing,3-6,facebook,lack_jobs,no,internship,not_sure,dhaka_metro_politan,1-3
+BSc in CSE,27-30,Male,Private,other,3.31-3.60,yes,less_6_months,design,none,network,lack_skills,yes,training,yes,dhaka_metro_politan,1-3
+BA Honours,27-30,Male,Private,arts,3.61-4.00,yes,less_6_months,design,3-6,facebook,lack_skills,no,training,no,other_divisional_city,4-7
+BBA,27-30,Male,National,business,2.50-3.00,yes,6_12_months,business_logic,1-3,facebook,experience_required,no,internship,yes,dhaka_metro_politan,8-10
+MA,27-30,Male,National,arts,2.50-3.00,yes,less_6_months,design,none,linkedin,lack_skills,yes,career_guidance,no,dhaka_metro_politan,0
+BBA,27-30,Male,National,business,3.01-3.30,yes,less_6_months,business_logic,1-3,facebook,experience_required,no,internship,yes,dhaka_metro_politan,1-3
+BSc in CSE,27-30,Male,Private,cse,3.01-3.30,yes,less_6_months,design,3-6,bdjobs,lack_jobs,no,training,no,district_town,4-7
+BBA,23-26,Female,National,business,3.01-3.30,part_time,less_6_months,marketing,none,network,lack_skills,yes,career_guidance,no,dhaka_metro_politan,1-3
+BSc in CSE,27-30,Male,Private,engineering,2.50-3.00,yes,2_plus_years,marketing,6_more,linkedin,lack_skills,no,training,no,dhaka_metro_politan,4-7
+BBA,27-30,Female,Private,business,3.31-3.60,yes,less_6_months,business_logic,3-6,facebook,lack_jobs,yes,career_guidance,no,dhaka_metro_politan,1-3
+BBA,27-30,Male,National,business,2.50-3.00,yes,less_6_months,marketing,6_more,network,experience_required,yes,government_programs,no,dhaka_metro_politan,1-3
+BSc in CSE,23-26,Male,Private,cse,3.01-3.30,part_time,less_6_months,design,none,facebook,lack_jobs,yes,career_guidance,no,dhaka_metro_politan,4-7
+BSc in CSE,27-30,Male,National,cse,2.50-3.00,yes,less_6_months,business_logic,1-3,linkedin,lack_jobs,yes,training,not_sure,district_town,1-3
+BSc in CSE,23-26,Female,Private,cse,3.31-3.60,yes,less_6_months,programming,3-6,facebook,lack_jobs,yes,internship,no,dhaka_metro_politan,0
+BSc in CSE,30+,Male,Public,cse,3.61-4.00,yes,less_6_months,programming,6_more,linkedin,experience_required,no,internship,not_sure,dhaka_metro_politan,0
+BSc in CSE,30+,Male,Public,cse,3.01-3.30,yes,less_6_months,programming,3-6,bdjobs,lack_jobs,no,career_guidance,not_sure,dhaka_metro_politan,1-3
+BSc in CSE,30+,Male,Private,cse,3.31-3.60,yes,1_2_years,programming,6_more,bdjobs,experience_required,no,training,no,dhaka_metro_politan,4-7
+BSc in CSE,30+,Male,International,cse,3.31-3.60,yes,less_6_months,programming,3-6,linkedin,lack_skills,no,training,no,dhaka_metro_politan,4-7
+BSc in CSE,30+,Male,Private,cse,3.61-4.00,yes,less_6_months,programming,6_more,bdjobs,lack_skills,no,training,no,dhaka_metro_politan,4-7
+BSc in CSE,18-22,Female,Private,cse,3.31-3.60,part_time,less_6_months,design,none,linkedin,education_mismatch,yes,internship,not_sure,dhaka_metro_politan,4-7
+LL.B,23-26,Female,Public,arts,3.31-3.60,no,less_6_months,none,none,network,lack_jobs,yes,career_guidance,not_sure,dhaka_metro_politan,8-10
+BSc in CE,27-30,Male,Private,engineering,3.61-4.00,part_time,6_12_months,communication,none,network,lack_jobs,yes,government_programs,no,dhaka_metro_politan,4-7
+BSc in CE,27-30,Male,International,engineering,3.31-3.60,no,less_6_months,communication,none,linkedin,education_mismatch,yes,training,not_sure,dhaka_metro_politan,1-3
+Masters,30+,Male,National,arts,3.31-3.60,yes,2_plus_years,business_logic,none,facebook,education_mismatch,yes,government_programs,no,dhaka_metro_politan,8-10
+BSc in CSE,27-30,Male,Private,cse,3.01-3.30,yes,less_6_months,communication,none,network,lack_skills,yes,training,no,dhaka_metro_politan,8-10
+BSc in CSE,23-26,Female,Private,cse,3.31-3.60,part_time,less_6_months,design,none,linkedin,lack_jobs,yes,training,not_sure,dhaka_metro_politan,0
+BSc in CSE,23-26,Male,Private,cse,3.31-3.60,yes,less_6_months,design,none,linkedin,education_mismatch,yes,training,not_sure,dhaka_metro_politan,1-3
+BBA in Marketing,27-30,Male,Private,business,3.61-4.00,yes,1_2_years,marketing,1-3,facebook,lack_skills,yes,career_guidance,not_sure,dhaka_metro_politan,0
+BA in English,23-26,Female,Public,arts,3.61-4.00,yes,less_6_months,programming,6_more,bdjobs,lack_jobs,yes,government_programs,no,dhaka_metro_politan,1-3
+BSc in CE,27-30,Male,National,engineering,3.61-4.00,no,6_12_months,programming,3-6,network,lack_skills,yes,training,not_sure,dhaka_metro_politan,8-10
+BSc in CE,18-22,Male,International,engineering,3.61-4.00,part_time,2_plus_years,marketing,3-6,linkedin,lack_jobs,no,career_guidance,yes,district_town,4-7
+BSc in CSE,18-22,Female,International,cse,3.61-4.00,yes,1_2_years,none,1-3,network,lack_jobs,no,internship,not_sure,dhaka_metro_politan,8-10
+BBA in Marketing,30+,Male,Public,business,2.50-3.00,part_time,2_plus_years,design,none,facebook,experience_required,no,government_programs,yes,dhaka_metro_politan,0
+MBA,30+,Male,Public,business,2.50-3.00,part_time,1_2_years,communication,3-6,linkedin,experience_required,no,internship,no,district_town,4-7
+BBA in Marketing,23-26,Female,National,business,2.50-3.00,part_time,less_6_months,business_logic,1-3,facebook,experience_required,no,career_guidance,not_sure,district_town,8-10
+BSc in CE,18-22,Male,Private,engineering,2.50-3.00,part_time,1_2_years,programming,none,bdjobs,lack_jobs,yes,career_guidance,not_sure,dhaka_metro_politan,0
+BSc in CSE,27-30,Male,National,cse,3.61-4.00,no,6_12_months,marketing,6_more,facebook,lack_skills,yes,internship,no,rural_area,4-7
+BSc in EEE,18-22,Female,Private,engineering,3.01-3.30,yes,6_12_months,marketing,1-3,bdjobs,experience_required,yes,career_guidance,no,district_town,1-3
+MBA,30+,Male,National,business,3.01-3.30,yes,6_12_months,programming,6_more,network,lack_jobs,yes,government_programs,yes,district_town,8-10
+BSc in CE,27-30,Male,Private,engineering,3.31-3.60,yes,1_2_years,communication,6_more,facebook,lack_skills,yes,training,not_sure,rural_area,1-3
+BBA in Marketing,18-22,Male,Private,business,3.01-3.30,yes,less_6_months,programming,1-3,facebook,education_mismatch,yes,training,no,dhaka_metro_politan,0
+BBA in Marketing,27-30,Male,International,business,3.01-3.30,part_time,6_12_months,communication,1-3,bdjobs,experience_required,yes,training,yes,district_town,0
+BA in English,27-30,Female,International,arts,3.31-3.60,no,1_2_years,programming,3-6,facebook,education_mismatch,no,career_guidance,yes,other_divisional_city,4-7
+BSc in CSE,30+,Male,Public,cse,3.31-3.60,no,less_6_months,none,6_more,network,experience_required,yes,training,not_sure,district_town,1-3
+BA in English,30+,Male,Public,arts,3.31-3.60,part_time,less_6_months,marketing,6_more,bdjobs,lack_skills,yes,career_guidance,no,dhaka_metro_politan,1-3
+BA in English,23-26,Female,Public,arts,3.01-3.30,part_time,1_2_years,communication,1-3,bdjobs,experience_required,no,government_programs,not_sure,district_town,8-10
+BSc in CSE,18-22,Male,National,cse,3.61-4.00,no,less_6_months,business_logic,3-6,network,education_mismatch,yes,career_guidance,no,other_divisional_city,0
+BSc in CSE,27-30,Male,International,cse,3.61-4.00,no,2_plus_years,communication,none,linkedin,education_mismatch,yes,career_guidance,no,dhaka_metro_politan,0
+BSc in CE,18-22,Male,International,engineering,3.01-3.30,no,1_2_years,marketing,6_more,bdjobs,lack_skills,no,internship,no,other_divisional_city,8-10
+BSc in CE,27-30,Female,National,engineering,3.01-3.30,part_time,6_12_months,none,1-3,bdjobs,lack_skills,no,government_programs,not_sure,district_town,1-3
+BA in English,23-26,Male,National,arts,3.31-3.60,yes,1_2_years,business_logic,6_more,network,lack_jobs,no,government_programs,not_sure,dhaka_metro_politan,1-3
+BSc in CSE,23-26,Male,National,cse,3.31-3.60,yes,less_6_months,programming,none,network,lack_jobs,yes,internship,not_sure,district_town,1-3
+BBA in Marketing,27-30,Female,Public,business,2.50-3.00,no,less_6_months,marketing,3-6,linkedin,lack_skills,yes,internship,yes,other_divisional_city,8-10
+BSc in EEE,18-22,Male,National,engineering,3.01-3.30,yes,less_6_months,communication,3-6,network,education_mismatch,no,government_programs,yes,rural_area,8-10
+BA in English,23-26,Female,Private,arts,3.31-3.60,yes,less_6_months,programming,1-3,network,experience_required,yes,internship,not_sure,rural_area,0
+BBA in Marketing,27-30,Male,International,business,3.01-3.30,yes,6_12_months,programming,3-6,linkedin,lack_skills,no,career_guidance,yes,dhaka_metro_politan,4-7
+BSc in CSE,27-30,Male,International,cse,3.31-3.60,no,less_6_months,none,3-6,network,education_mismatch,yes,career_guidance,not_sure,dhaka_metro_politan,8-10
+BSc in CSE,27-30,Male,Private,cse,2.50-3.00,no,2_plus_years,communication,none,network,lack_jobs,yes,training,no,rural_area,8-10
+BA in English,18-22,Female,Private,arts,3.01-3.30,part_time,6_12_months,communication,6_more,bdjobs,experience_required,yes,career_guidance,not_sure,rural_area,4-7
+BBA in Marketing,23-26,Male,National,business,3.31-3.60,part_time,less_6_months,marketing,1-3,facebook,experience_required,yes,government_programs,yes,district_town,1-3
+BSc in CSE,30+,Female,National,cse,3.01-3.30,part_time,1_2_years,marketing,6_more,facebook,lack_skills,no,training,not_sure,dhaka_metro_politan,4-7
+BBA in Marketing,27-30,Male,Public,business,2.50-3.00,yes,less_6_months,business_logic,1-3,facebook,experience_required,no,internship,no,rural_area,0
+MBA,27-30,Male,Private,business,2.50-3.00,yes,1_2_years,marketing,none,linkedin,experience_required,yes,career_guidance,yes,other_divisional_city,4-7
+MBA,27-30,Female,National,business,2.50-3.00,part_time,6_12_months,design,none,bdjobs,lack_jobs,no,training,no,district_town,8-10
+MBA,27-30,Male,International,business,3.01-3.30,no,6_12_months,design,1-3,facebook,lack_jobs,no,training,not_sure,other_divisional_city,0
+BSc in CE,23-26,Male,International,engineering,2.50-3.00,part_time,2_plus_years,design,1-3,bdjobs,experience_required,yes,training,no,other_divisional_city,8-10
+BSc in EEE,30+,Female,Public,engineering,3.61-4.00,no,less_6_months,communication,3-6,linkedin,lack_skills,no,career_guidance,yes,rural_area,0
+BSc in CSE,27-30,Male,International,cse,2.50-3.00,yes,6_12_months,communication,1-3,facebook,education_mismatch,yes,training,yes,dhaka_metro_politan,0
+BBA in Marketing,18-22,Male,International,business,2.50-3.00,yes,less_6_months,none,1-3,linkedin,lack_skills,no,government_programs,yes,rural_area,0
+BSc in CE,30+,Male,National,engineering,3.61-4.00,no,2_plus_years,programming,6_more,network,lack_jobs,no,government_programs,not_sure,district_town,4-7
+BBA in Marketing,23-26,Female,Public,business,3.31-3.60,no,6_12_months,marketing,1-3,network,lack_jobs,yes,government_programs,no,rural_area,1-3
+MBA,30+,Male,National,business,3.31-3.60,yes,2_plus_years,none,1-3,linkedin,experience_required,yes,internship,no,district_town,8-10
+BSc in CE,30+,Male,International,engineering,3.31-3.60,no,1_2_years,design,1-3,network,lack_jobs,yes,internship,yes,other_divisional_city,0
+BBA in Marketing,30+,Male,International,business,3.01-3.30,no,1_2_years,design,6_more,linkedin,lack_skills,no,internship,yes,dhaka_metro_politan,0
+BSc in CE,18-22,Female,Private,engineering,3.31-3.60,no,1_2_years,design,none,linkedin,education_mismatch,no,internship,not_sure,other_divisional_city,0
+MBA,18-22,Male,International,business,3.01-3.30,no,less_6_months,programming,6_more,facebook,education_mismatch,no,career_guidance,not_sure,dhaka_metro_politan,0
+BSc in CSE,30+,Male,Private,cse,3.61-4.00,yes,less_6_months,design,6_more,bdjobs,experience_required,no,internship,yes,rural_area,8-10
+BSc in EEE,18-22,Male,International,engineering,3.61-4.00,yes,2_plus_years,communication,3-6,bdjobs,education_mismatch,no,internship,no,other_divisional_city,4-7
+BA in English,23-26,Male,National,arts,3.01-3.30,no,6_12_months,marketing,none,linkedin,education_mismatch,yes,government_programs,yes,other_divisional_city,8-10
+BSc in CE,30+,Female,Public,engineering,3.31-3.60,yes,1_2_years,design,3-6,bdjobs,education_mismatch,yes,training,yes,dhaka_metro_politan,1-3
+BSc in CE,30+,Male,Public,engineering,2.50-3.00,yes,2_plus_years,design,1-3,facebook,lack_skills,no,training,not_sure,rural_area,0
+BA in English,30+,Male,Private,arts,2.50-3.00,yes,2_plus_years,business_logic,none,linkedin,education_mismatch,yes,internship,yes,rural_area,1-3
+BSc in CE,27-30,Female,National,engineering,3.01-3.30,no,2_plus_years,none,1-3,linkedin,lack_jobs,no,career_guidance,no,rural_area,1-3
+BSc in CE,18-22,Male,National,engineering,3.61-4.00,yes,2_plus_years,communication,6_more,bdjobs,lack_skills,yes,internship,yes,district_town,1-3
+BA in English,30+,Male,Private,arts,3.01-3.30,yes,1_2_years,communication,1-3,facebook,experience_required,no,training,yes,dhaka_metro_politan,8-10
+BSc in CSE,30+,Female,International,cse,2.50-3.00,no,6_12_months,marketing,6_more,network,lack_skills,no,career_guidance,not_sure,dhaka_metro_politan,1-3
+BSc in CE,18-22,Male,Public,engineering,3.01-3.30,yes,less_6_months,none,6_more,network,experience_required,yes,career_guidance,not_sure,dhaka_metro_politan,1-3
+BBA in Marketing,30+,Male,Private,business,3.31-3.60,part_time,1_2_years,marketing,none,bdjobs,experience_required,yes,training,not_sure,dhaka_metro_politan,4-7
+BSc in CE,30+,Male,Private,engineering,2.50-3.00,yes,1_2_years,communication,6_more,network,lack_skills,no,training,yes,rural_area,8-10
+BBA in Marketing,30+,Female,International,business,3.31-3.60,part_time,1_2_years,none,6_more,bdjobs,education_mismatch,no,career_guidance,not_sure,other_divisional_city,1-3
+BSc in CSE,30+,Male,National,cse,2.50-3.00,no,6_12_months,business_logic,6_more,facebook,lack_skills,no,government_programs,not_sure,other_divisional_city,0
+BA in English,18-22,Female,National,arts,3.31-3.60,yes,1_2_years,marketing,1-3,bdjobs,experience_required,yes,internship,not_sure,rural_area,1-3
+BSc in CSE,30+,Male,Public,cse,3.01-3.30,no,1_2_years,design,3-6,linkedin,lack_jobs,no,career_guidance,yes,dhaka_metro_politan,4-7
+BSc in CE,18-22,Male,International,engineering,2.50-3.00,no,less_6_months,programming,6_more,linkedin,lack_jobs,yes,internship,not_sure,dhaka_metro_politan,4-7
+BBA in Marketing,23-26,Female,International,business,2.50-3.00,part_time,2_plus_years,communication,none,network,lack_skills,yes,career_guidance,not_sure,dhaka_metro_politan,8-10
+BSc in CSE,23-26,Male,Public,cse,3.01-3.30,no,1_2_years,marketing,6_more,facebook,education_mismatch,yes,internship,not_sure,rural_area,1-3
+BSc in CSE,18-22,Female,Private,cse,2.50-3.00,part_time,2_plus_years,none,3-6,network,lack_jobs,yes,training,not_sure,rural_area,1-3
+BA in English,23-26,Male,International,arts,2.50-3.00,part_time,less_6_months,marketing,none,facebook,education_mismatch,no,government_programs,not_sure,district_town,8-10
+MBA,18-22,Male,International,business,3.31-3.60,yes,1_2_years,marketing,none,linkedin,lack_skills,yes,government_programs,not_sure,dhaka_metro_politan,8-10
+MBA,27-30,Male,Public,business,3.61-4.00,no,1_2_years,communication,1-3,bdjobs,lack_skills,yes,government_programs,yes,other_divisional_city,0
+BBA in Marketing,30+,Male,National,business,2.50-3.00,yes,1_2_years,business_logic,3-6,network,lack_jobs,no,internship,not_sure,district_town,4-7
+BSc in EEE,27-30,Female,National,engineering,3.01-3.30,no,6_12_months,none,none,bdjobs,education_mismatch,no,government_programs,not_sure,rural_area,1-3
+BBA in Marketing,23-26,Male,Private,business,3.61-4.00,yes,1_2_years,business_logic,6_more,network,lack_jobs,no,training,no,rural_area,1-3
+BSc in EEE,27-30,Female,Private,engineering,2.50-3.00,no,1_2_years,programming,none,bdjobs,experience_required,no,government_programs,no,other_divisional_city,0
+BSc in CSE,27-30,Male,National,cse,2.50-3.00,no,1_2_years,marketing,1-3,network,lack_skills,yes,government_programs,yes,dhaka_metro_politan,8-10
+BSc in CSE,27-30,Male,National,cse,3.31-3.60,no,1_2_years,design,none,bdjobs,experience_required,no,career_guidance,no,dhaka_metro_politan,0
+BBA in Marketing,30+,Female,National,business,2.50-3.00,part_time,less_6_months,none,6_more,bdjobs,education_mismatch,no,training,not_sure,dhaka_metro_politan,8-10
+BA in English,23-26,Male,Private,arts,2.50-3.00,yes,6_12_months,programming,none,bdjobs,education_mismatch,no,internship,not_sure,rural_area,8-10
+BSc in EEE,27-30,Female,International,engineering,3.61-4.00,yes,2_plus_years,design,1-3,network,education_mismatch,no,internship,not_sure,dhaka_metro_politan,8-10
+MBA,27-30,Male,Public,business,3.01-3.30,no,6_12_months,business_logic,none,network,lack_jobs,no,training,yes,district_town,8-10
+BSc in CE,18-22,Male,Public,engineering,2.50-3.00,part_time,2_plus_years,business_logic,6_more,facebook,education_mismatch,no,government_programs,no,other_divisional_city,4-7
+BBA in Marketing,23-26,Female,Public,business,3.61-4.00,yes,less_6_months,business_logic,1-3,facebook,experience_required,yes,training,yes,district_town,0
+BSc in CSE,18-22,Male,Private,cse,3.01-3.30,part_time,1_2_years,design,6_more,network,experience_required,yes,training,yes,district_town,0
+BA in English,18-22,Male,National,arts,3.61-4.00,part_time,2_plus_years,design,none,network,lack_jobs,no,training,not_sure,rural_area,4-7
+BSc in CSE,23-26,Female,Public,cse,3.61-4.00,no,6_12_months,none,1-3,facebook,education_mismatch,yes,government_programs,yes,rural_area,8-10
+BSc in CE,18-22,Male,International,engineering,3.61-4.00,part_time,2_plus_years,design,6_more,network,lack_skills,yes,government_programs,yes,other_divisional_city,4-7
+MBA,23-26,Male,International,business,2.50-3.00,part_time,less_6_months,design,6_more,network,lack_skills,yes,government_programs,not_sure,rural_area,1-3
+BBA in Marketing,30+,Female,International,business,3.31-3.60,part_time,2_plus_years,design,3-6,linkedin,education_mismatch,yes,career_guidance,yes,rural_area,0
+BBA in Marketing,18-22,Male,National,business,3.61-4.00,part_time,less_6_months,design,none,linkedin,education_mismatch,no,training,not_sure,dhaka_metro_politan,4-7
+BSc in CSE,27-30,Male,International,cse,2.50-3.00,yes,6_12_months,design,6_more,linkedin,lack_skills,yes,training,no,other_divisional_city,0
+BSc in EEE,18-22,Prefer not to say,International,engineering,3.61-4.00,part_time,6_12_months,design,1-3,network,experience_required,yes,government_programs,yes,other_divisional_city,8-10
+MBA,23-26,Male,Public,business,3.31-3.60,no,1_2_years,marketing,1-3,network,education_mismatch,no,training,not_sure,dhaka_metro_politan,1-3
+MBA,27-30,Female,Private,business,3.01-3.30,part_time,6_12_months,programming,6_more,network,lack_skills,no,training,yes,dhaka_metro_politan,1-3
+BSc in CSE,27-30,Male,National,cse,3.01-3.30,yes,2_plus_years,business_logic,3-6,network,lack_jobs,yes,internship,not_sure,rural_area,4-7
+MBA,30+,Female,International,business,3.01-3.30,no,6_12_months,marketing,3-6,facebook,lack_skills,no,government_programs,no,dhaka_metro_politan,0
+BSc in EEE,23-26,Male,Public,engineering,3.31-3.60,no,2_plus_years,business_logic,none,bdjobs,experience_required,no,training,yes,district_town,8-10
+BSc in CSE,18-22,Female,Public,cse,2.50-3.00,part_time,less_6_months,design,3-6,network,experience_required,no,internship,yes,other_divisional_city,8-10
+BSc in EEE,27-30,Male,National,engineering,2.50-3.00,yes,less_6_months,programming,none,facebook,lack_jobs,yes,training,not_sure,rural_area,4-7
+BSc in CE,27-30,Male,Public,engineering,2.50-3.00,no,2_plus_years,design,none,bdjobs,lack_jobs,yes,internship,not_sure,district_town,0
+BBA in Marketing,18-22,Female,Public,business,2.50-3.00,part_time,1_2_years,communication,none,bdjobs,lack_skills,yes,career_guidance,yes,other_divisional_city,4-7
+BBA in Marketing,18-22,Male,Public,business,3.61-4.00,no,6_12_months,marketing,1-3,linkedin,education_mismatch,no,training,no,other_divisional_city,1-3
+BSc in CSE,27-30,Female,National,cse,3.01-3.30,part_time,less_6_months,communication,6_more,linkedin,education_mismatch,no,career_guidance,no,rural_area,0
+BSc in EEE,23-26,Female,Public,engineering,2.50-3.00,no,6_12_months,communication,3-6,facebook,education_mismatch,yes,internship,not_sure,rural_area,8-10
+BSc in CE,27-30,Male,Private,engineering,3.31-3.60,no,6_12_months,design,1-3,bdjobs,education_mismatch,no,internship,not_sure,district_town,8-10
+BSc in CE,27-30,Male,National,engineering,3.61-4.00,part_time,6_12_months,programming,3-6,bdjobs,lack_skills,no,internship,yes,other_divisional_city,8-10
+BSc in EEE,27-30,Female,Public,engineering,3.31-3.60,yes,2_plus_years,marketing,1-3,linkedin,education_mismatch,yes,internship,no,district_town,1-3
+BSc in CE,23-26,Male,Public,engineering,3.01-3.30,yes,2_plus_years,none,none,network,lack_jobs,yes,government_programs,no,dhaka_metro_politan,4-7
+MBA,27-30,Female,Private,business,3.61-4.00,part_time,6_12_months,business_logic,6_more,linkedin,lack_skills,no,internship,not_sure,other_divisional_city,4-7
+MBA,23-26,Male,Public,business,2.50-3.00,no,1_2_years,marketing,6_more,bdjobs,education_mismatch,yes,internship,not_sure,dhaka_metro_politan,1-3
+BA in English,23-26,Prefer not to say,Private,arts,2.50-3.00,no,less_6_months,marketing,none,linkedin,lack_skills,no,career_guidance,yes,district_town,0
+BSc in EEE,23-26,Male,International,engineering,3.31-3.60,no,less_6_months,business_logic,none,facebook,education_mismatch,no,internship,yes,rural_area,8-10
+BSc in CSE,18-22,Male,National,cse,2.50-3.00,yes,1_2_years,communication,none,bdjobs,lack_jobs,no,internship,yes,district_town,0
+BSc in CE,27-30,Female,National,engineering,3.61-4.00,yes,less_6_months,design,3-6,linkedin,experience_required,yes,career_guidance,not_sure,other_divisional_city,4-7
+MBA,27-30,Male,Private,business,3.31-3.60,part_time,6_12_months,communication,none,facebook,lack_jobs,yes,government_programs,not_sure,rural_area,1-3
+MBA,18-22,Prefer not to say,Private,business,2.50-3.00,no,1_2_years,none,3-6,bdjobs,lack_jobs,yes,government_programs,no,other_divisional_city,1-3
+BSc in CE,27-30,Male,International,engineering,3.61-4.00,no,1_2_years,communication,1-3,linkedin,lack_jobs,no,training,not_sure,other_divisional_city,1-3
+BSc in CE,27-30,Female,International,engineering,3.01-3.30,yes,1_2_years,design,6_more,facebook,lack_skills,yes,government_programs,not_sure,rural_area,1-3
+BSc in CSE,27-30,Male,International,cse,3.31-3.60,yes,less_6_months,none,none,bdjobs,experience_required,no,internship,not_sure,other_divisional_city,0
+BSc in CE,23-26,Female,Private,engineering,2.50-3.00,no,1_2_years,none,1-3,network,lack_skills,no,training,not_sure,district_town,8-10
+BSc in CE,27-30,Male,Private,engineering,3.61-4.00,no,1_2_years,none,none,linkedin,education_mismatch,no,career_guidance,yes,dhaka_metro_politan,0
+MBA,23-26,Female,Public,business,3.01-3.30,yes,2_plus_years,business_logic,3-6,linkedin,lack_jobs,yes,training,not_sure,district_town,1-3
+BBA in Marketing,30+,Prefer not to say,International,business,3.01-3.30,yes,2_plus_years,design,3-6,linkedin,lack_skills,yes,internship,no,other_divisional_city,4-7
+BA in English,18-22,Female,Private,arts,3.31-3.60,no,1_2_years,none,6_more,network,experience_required,yes,career_guidance,yes,district_town,1-3
+BSc in CE,18-22,Male,International,engineering,3.61-4.00,part_time,2_plus_years,design,none,facebook,lack_skills,no,career_guidance,yes,dhaka_metro_politan,8-10
+BA in English,18-22,Female,Private,arts,2.50-3.00,no,less_6_months,none,none,bdjobs,experience_required,no,internship,not_sure,rural_area,8-10
+BSc in CSE,23-26,Prefer not to say,National,cse,3.31-3.60,part_time,6_12_months,communication,6_more,bdjobs,lack_skills,yes,training,no,district_town,4-7
+BSc in CSE,18-22,Female,International,cse,3.31-3.60,no,1_2_years,none,1-3,linkedin,lack_skills,yes,government_programs,no,rural_area,1-3
+BSc in CSE,23-26,Prefer not to say,Public,cse,3.31-3.60,no,2_plus_years,marketing,3-6,facebook,experience_required,no,government_programs,not_sure,other_divisional_city,1-3
+BSc in EEE,30+,Female,National,engineering,3.61-4.00,part_time,2_plus_years,design,3-6,bdjobs,lack_skills,yes,government_programs,yes,dhaka_metro_politan,8-10
+BSc in CE,30+,Male,Private,engineering,3.31-3.60,no,6_12_months,none,none,facebook,experience_required,no,government_programs,no,rural_area,1-3
+BSc in CE,30+,Female,Private,engineering,2.50-3.00,yes,6_12_months,marketing,3-6,facebook,education_mismatch,no,internship,no,other_divisional_city,0
+MBA,18-22,Male,Private,business,3.61-4.00,part_time,6_12_months,programming,6_more,network,lack_skills,yes,government_programs,no,district_town,0
+BSc in CE,23-26,Female,Private,engineering,3.31-3.60,yes,6_12_months,programming,6_more,facebook,education_mismatch,no,internship,no,dhaka_metro_politan,0
+BSc in CE,18-22,Male,Public,engineering,3.01-3.30,yes,less_6_months,communication,none,network,experience_required,yes,training,no,other_divisional_city,4-7
+BBA in Marketing,23-26,Female,National,business,3.61-4.00,yes,less_6_months,programming,3-6,linkedin,education_mismatch,yes,career_guidance,not_sure,rural_area,4-7
+BBA in Marketing,23-26,Male,Public,business,3.01-3.30,yes,1_2_years,business_logic,3-6,network,education_mismatch,no,training,no,district_town,1-3
+BSc in CSE,23-26,Female,International,cse,2.50-3.00,part_time,2_plus_years,none,3-6,linkedin,education_mismatch,no,training,no,other_divisional_city,1-3
+BSc in CSE,23-26,Male,Private,cse,3.31-3.60,no,6_12_months,design,6_more,linkedin,lack_skills,yes,training,not_sure,district_town,1-3
+BSc in CSE,18-22,Female,Private,cse,3.01-3.30,part_time,6_12_months,communication,6_more,facebook,experience_required,yes,internship,not_sure,dhaka_metro_politan,0
+BBA in Marketing,27-30,Male,Public,business,3.01-3.30,yes,less_6_months,programming,none,network,lack_skills,yes,career_guidance,yes,rural_area,1-3
+BA in English,18-22,Female,Private,arts,3.61-4.00,yes,1_2_years,business_logic,1-3,bdjobs,lack_skills,yes,training,yes,dhaka_metro_politan,0
+BBA in Marketing,27-30,Male,International,business,3.31-3.60,yes,1_2_years,communication,3-6,facebook,experience_required,no,career_guidance,no,other_divisional_city,8-10
+BSc in CE,27-30,Female,International,engineering,3.01-3.30,yes,1_2_years,business_logic,1-3,facebook,lack_jobs,yes,government_programs,no,district_town,0
+BSc in CE,23-26,Male,National,engineering,3.31-3.60,yes,less_6_months,business_logic,3-6,facebook,education_mismatch,yes,career_guidance,yes,rural_area,0
+BSc in CE,27-30,Female,Public,engineering,3.01-3.30,no,1_2_years,business_logic,1-3,network,education_mismatch,yes,internship,no,rural_area,0
+BSc in CE,23-26,Prefer not to say,International,engineering,3.31-3.60,yes,6_12_months,none,3-6,linkedin,experience_required,no,training,yes,rural_area,8-10
+MBA,23-26,Female,Private,business,2.50-3.00,part_time,less_6_months,none,6_more,network,lack_skills,yes,internship,yes,district_town,8-10
+BBA in Marketing,18-22,Male,Public,business,3.31-3.60,part_time,6_12_months,marketing,none,facebook,lack_skills,no,government_programs,not_sure,rural_area,1-3
+BA in English,30+,Female,Private,arts,2.50-3.00,part_time,less_6_months,programming,3-6,network,experience_required,no,government_programs,no,dhaka_metro_politan,8-10
+BSc in CSE,27-30,Male,Public,cse,2.50-3.00,part_time,6_12_months,programming,6_more,facebook,education_mismatch,yes,training,yes,district_town,0
+MBA,23-26,Female,International,business,3.61-4.00,no,2_plus_years,programming,6_more,bdjobs,lack_skills,no,training,no,rural_area,1-3
+BSc in CSE,30+,Male,Private,cse,2.50-3.00,part_time,2_plus_years,communication,3-6,network,experience_required,yes,career_guidance,no,district_town,4-7
+BSc in CSE,27-30,Male,International,cse,3.61-4.00,yes,6_12_months,business_logic,none,linkedin,lack_jobs,no,internship,no,rural_area,0
+BBA in Marketing,23-26,Male,National,business,2.50-3.00,no,2_plus_years,business_logic,none,facebook,experience_required,yes,internship,no,rural_area,8-10
+BSc in CE,23-26,Female,National,engineering,3.61-4.00,part_time,6_12_months,design,6_more,facebook,lack_skills,no,internship,yes,dhaka_metro_politan,1-3
+MBA,23-26,Male,International,business,3.01-3.30,yes,1_2_years,marketing,none,linkedin,experience_required,no,career_guidance,yes,rural_area,1-3
+BSc in EEE,30+,Female,International,engineering,2.50-3.00,no,less_6_months,programming,3-6,bdjobs,lack_jobs,yes,training,no,rural_area,4-7
+BSc in EEE,27-30,Male,International,engineering,3.31-3.60,yes,6_12_months,programming,1-3,bdjobs,education_mismatch,yes,government_programs,not_sure,dhaka_metro_politan,1-3
+BSc in EEE,18-22,Male,Public,engineering,3.01-3.30,yes,less_6_months,marketing,1-3,linkedin,lack_jobs,no,internship,not_sure,rural_area,8-10
+BSc in CSE,30+,Female,National,cse,3.31-3.60,yes,6_12_months,business_logic,3-6,linkedin,education_mismatch,no,training,not_sure,district_town,1-3
+BSc in CSE,30+,Male,Public,cse,3.31-3.60,yes,less_6_months,communication,6_more,facebook,lack_jobs,yes,training,not_sure,district_town,8-10
+BA in English,30+,Prefer not to say,Public,arts,2.50-3.00,part_time,less_6_months,business_logic,6_more,network,education_mismatch,yes,training,yes,rural_area,1-3
+BSc in CSE,18-22,Male,Public,cse,3.01-3.30,part_time,2_plus_years,design,3-6,facebook,experience_required,yes,career_guidance,no,rural_area,8-10
+BSc in CE,27-30,Female,Private,engineering,3.31-3.60,yes,2_plus_years,design,3-6,network,experience_required,no,career_guidance,not_sure,dhaka_metro_politan,8-10
+BSc in CSE,23-26,Prefer not to say,Private,cse,3.01-3.30,yes,less_6_months,programming,1-3,facebook,education_mismatch,yes,training,not_sure,dhaka_metro_politan,1-3
+BBA in Marketing,23-26,Female,International,business,3.01-3.30,part_time,1_2_years,marketing,3-6,bdjobs,education_mismatch,yes,government_programs,yes,rural_area,1-3
+BA in English,27-30,Male,Public,arts,3.01-3.30,part_time,1_2_years,marketing,6_more,network,lack_skills,no,internship,yes,rural_area,0
+MBA,30+,Female,Public,business,3.61-4.00,part_time,6_12_months,communication,3-6,linkedin,lack_jobs,no,internship,yes,dhaka_metro_politan,8-10
+BSc in CSE,18-22,Male,Public,cse,3.01-3.30,part_time,2_plus_years,none,3-6,bdjobs,education_mismatch,no,training,no,rural_area,8-10
+BBA in Marketing,27-30,Female,International,business,3.31-3.60,no,2_plus_years,programming,3-6,facebook,lack_skills,no,internship,not_sure,rural_area,0
+BSc in CE,27-30,Male,Private,engineering,3.31-3.60,no,2_plus_years,none,none,network,education_mismatch,yes,government_programs,yes,rural_area,8-10
+BA in English,18-22,Female,Private,arts,3.31-3.60,no,2_plus_years,marketing,3-6,linkedin,education_mismatch,yes,career_guidance,no,dhaka_metro_politan,0
+BA in English,18-22,Male,Public,arts,3.01-3.30,yes,1_2_years,programming,1-3,bdjobs,lack_jobs,no,internship,not_sure,district_town,4-7
+BSc in CSE,30+,Female,National,cse,3.01-3.30,yes,less_6_months,none,none,network,lack_jobs,no,internship,not_sure,rural_area,8-10
+BSc in CSE,18-22,Male,Private,cse,3.31-3.60,no,1_2_years,marketing,3-6,facebook,lack_jobs,yes,career_guidance,no,district_town,0
+BA in English,23-26,Female,Public,arts,3.01-3.30,no,less_6_months,none,none,network,experience_required,yes,government_programs,not_sure,dhaka_metro_politan,8-10
+BSc in EEE,27-30,Male,National,engineering,3.61-4.00,part_time,less_6_months,design,1-3,network,experience_required,no,internship,yes,other_divisional_city,4-7
+BA in English,18-22,Female,Private,arts,3.31-3.60,part_time,6_12_months,none,6_more,network,lack_skills,no,government_programs,yes,dhaka_metro_politan,1-3
+MBA,27-30,Male,Private,business,3.61-4.00,no,2_plus_years,programming,6_more,linkedin,lack_skills,no,internship,no,rural_area,4-7
+BSc in CSE,23-26,Male,Public,cse,3.01-3.30,part_time,1_2_years,design,none,bdjobs,lack_jobs,yes,internship,not_sure,other_divisional_city,4-7
+BBA in Marketing,23-26,Female,International,business,3.01-3.30,part_time,less_6_months,business_logic,none,linkedin,education_mismatch,yes,internship,not_sure,dhaka_metro_politan,1-3
+BSc in EEE,23-26,Male,National,engineering,3.31-3.60,part_time,1_2_years,business_logic,3-6,bdjobs,experience_required,no,government_programs,yes,rural_area,0
+BSc in CE,18-22,Female,National,engineering,3.31-3.60,yes,6_12_months,design,1-3,network,lack_skills,no,career_guidance,no,rural_area,1-3
+BSc in CSE,18-22,Male,National,cse,3.01-3.30,yes,2_plus_years,programming,none,linkedin,experience_required,yes,training,no,district_town,4-7
+MBA,18-22,Female,National,business,3.01-3.30,part_time,1_2_years,communication,6_more,facebook,lack_jobs,yes,career_guidance,no,rural_area,4-7
+BSc in CE,27-30,Male,National,engineering,2.50-3.00,no,1_2_years,business_logic,none,facebook,lack_jobs,yes,internship,yes,rural_area,1-3
+BSc in CSE,18-22,Female,International,cse,2.50-3.00,no,1_2_years,none,3-6,facebook,experience_required,yes,government_programs,yes,district_town,1-3
+MBA,27-30,Male,Public,business,2.50-3.00,yes,2_plus_years,business_logic,6_more,network,education_mismatch,yes,internship,no,district_town,4-7
+BA in English,27-30,Female,International,arts,2.50-3.00,yes,less_6_months,business_logic,3-6,facebook,lack_skills,yes,internship,not_sure,other_divisional_city,0
+BSc in CSE,30+,Male,Public,cse,3.31-3.60,part_time,1_2_years,none,3-6,facebook,lack_skills,yes,career_guidance,yes,rural_area,8-10
+BSc in CSE,30+,Female,International,cse,3.31-3.60,yes,2_plus_years,marketing,6_more,network,experience_required,yes,career_guidance,no,rural_area,8-10
+BBA in Marketing,27-30,Prefer not to say,National,business,2.50-3.00,yes,less_6_months,programming,1-3,network,lack_jobs,yes,internship,yes,district_town,8-10
+BBA in Marketing,23-26,Female,Public,business,3.61-4.00,no,less_6_months,business_logic,none,facebook,lack_skills,yes,career_guidance,not_sure,dhaka_metro_politan,1-3
+MBA,23-26,Male,International,business,3.61-4.00,no,6_12_months,programming,6_more,linkedin,experience_required,yes,training,yes,district_town,8-10
+BSc in CE,23-26,Prefer not to say,International,engineering,2.50-3.00,no,2_plus_years,programming,1-3,facebook,education_mismatch,no,internship,not_sure,other_divisional_city,8-10
+BSc in CSE,30+,Prefer not to say,International,cse,2.50-3.00,no,less_6_months,programming,3-6,linkedin,experience_required,yes,government_programs,not_sure,district_town,0
+BSc in CSE,23-26,Female,National,cse,3.61-4.00,yes,2_plus_years,communication,1-3,network,education_mismatch,no,career_guidance,yes,dhaka_metro_politan,0
+BSc in CE,30+,Male,Public,engineering,2.50-3.00,part_time,less_6_months,marketing,1-3,network,experience_required,no,training,no,other_divisional_city,8-10
+BBA in Marketing,18-22,Female,National,business,2.50-3.00,part_time,1_2_years,programming,none,network,lack_jobs,no,training,yes,dhaka_metro_politan,4-7
+BA in English,27-30,Male,Public,arts,3.01-3.30,part_time,6_12_months,design,6_more,facebook,education_mismatch,yes,career_guidance,yes,dhaka_metro_politan,0
+BSc in CE,18-22,Female,National,engineering,2.50-3.00,yes,6_12_months,communication,none,linkedin,experience_required,yes,internship,yes,rural_area,1-3
+BBA in Marketing,18-22,Male,Public,business,3.61-4.00,no,less_6_months,design,none,bdjobs,lack_skills,no,career_guidance,not_sure,dhaka_metro_politan,0
+BBA in Marketing,23-26,Female,Public,business,3.61-4.00,yes,less_6_months,communication,3-6,linkedin,experience_required,yes,government_programs,yes,other_divisional_city,1-3
+BSc in EEE,18-22,Male,Private,engineering,3.01-3.30,yes,2_plus_years,none,6_more,bdjobs,experience_required,yes,career_guidance,not_sure,other_divisional_city,8-10
+MBA,18-22,Female,Private,business,2.50-3.00,part_time,2_plus_years,design,none,facebook,education_mismatch,no,training,yes,rural_area,1-3
+BSc in EEE,18-22,Male,National,engineering,3.01-3.30,part_time,less_6_months,none,6_more,bdjobs,lack_skills,yes,career_guidance,no,dhaka_metro_politan,1-3
+BA in English,27-30,Female,Private,arts,3.01-3.30,no,1_2_years,programming,1-3,linkedin,education_mismatch,yes,career_guidance,yes,district_town,0
+BA in English,27-30,Male,Private,arts,2.50-3.00,yes,2_plus_years,communication,3-6,facebook,experience_required,yes,government_programs,no,dhaka_metro_politan,4-7
+BA in English,27-30,Prefer not to say,International,arts,3.61-4.00,yes,1_2_years,business_logic,none,bdjobs,lack_skills,no,internship,yes,district_town,0
+BSc in CE,18-22,Male,National,engineering,3.01-3.30,no,2_plus_years,programming,6_more,network,lack_jobs,yes,internship,no,dhaka_metro_politan,0
+MBA,30+,Female,Private,business,3.31-3.60,part_time,2_plus_years,communication,none,network,experience_required,no,government_programs,yes,dhaka_metro_politan,8-10
+BSc in CE,23-26,Male,Private,engineering,3.01-3.30,no,less_6_months,business_logic,1-3,bdjobs,lack_skills,yes,government_programs,not_sure,district_town,1-3
+BSc in CSE,18-22,Female,Private,cse,3.01-3.30,no,6_12_months,programming,3-6,network,lack_skills,no,career_guidance,not_sure,district_town,1-3
+MBA,23-26,Male,Private,business,3.61-4.00,part_time,2_plus_years,programming,none,linkedin,lack_jobs,yes,career_guidance,not_sure,rural_area,4-7
+MBA,23-26,Prefer not to say,Private,business,3.61-4.00,part_time,2_plus_years,none,1-3,network,lack_skills,no,internship,not_sure,rural_area,0
+BSc in CSE,18-22,Male,Public,cse,3.31-3.60,part_time,less_6_months,communication,6_more,facebook,lack_jobs,no,internship,yes,rural_area,4-7
+BSc in CE,27-30,Female,International,engineering,3.61-4.00,no,1_2_years,programming,none,network,experience_required,yes,government_programs,no,dhaka_metro_politan,0
+BBA in Marketing,27-30,Male,National,business,2.50-3.00,no,6_12_months,communication,none,bdjobs,experience_required,yes,training,yes,district_town,8-10
+MBA,27-30,Female,Private,business,3.31-3.60,yes,6_12_months,communication,none,bdjobs,lack_jobs,yes,training,not_sure,rural_area,1-3
+BBA in Marketing,18-22,Male,Public,business,3.01-3.30,no,less_6_months,programming,6_more,facebook,experience_required,yes,training,no,dhaka_metro_politan,0
+BSc in CSE,23-26,Female,Private,cse,3.01-3.30,yes,2_plus_years,marketing,1-3,facebook,lack_jobs,no,career_guidance,no,dhaka_metro_politan,4-7
+BSc in CSE,27-30,Male,National,cse,2.50-3.00,part_time,2_plus_years,none,6_more,bdjobs,education_mismatch,yes,career_guidance,yes,dhaka_metro_politan,1-3
+MBA,18-22,Female,National,business,3.61-4.00,yes,less_6_months,marketing,3-6,network,lack_jobs,yes,government_programs,yes,dhaka_metro_politan,1-3
+BSc in CSE,18-22,Male,National,cse,3.61-4.00,yes,6_12_months,programming,none,network,experience_required,no,career_guidance,yes,district_town,1-3
+BA in English,18-22,Female,Public,arts,2.50-3.00,no,1_2_years,marketing,6_more,network,lack_jobs,no,government_programs,not_sure,dhaka_metro_politan,8-10
+BSc in CE,23-26,Male,Public,engineering,3.31-3.60,part_time,6_12_months,communication,6_more,bdjobs,experience_required,no,training,yes,other_divisional_city,1-3

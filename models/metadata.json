@@ -1,0 +1,114 @@
+{
+  "50k_kaggle": {
+    "id": "50k_kaggle",
+    "title": "50K Kaggle Graduates Dataset",
+    "file": "graduates_50k_kaggle.csv",
+    "raw_rows": 50000,
+    "raw_cols": 15,
+    "cleaned_rows": 37564,
+    "feature_count": 12,
+    "train_rows": 30051,
+    "test_rows": 7513,
+    "accuracy": 90.38,
+    "precision": 99.04,
+    "recall": 87.0,
+    "f1_score": 92.63,
+    "chart_url": "/charts/50k_kaggle_rf_charts.png",
+    "cleaning_steps": [
+      "Deduplication: Scanned 50,000 rows (0 duplicates removed).",
+      "Missing & Leakage Removal: Dropped Job_Sector (23,893 missing / 47.8% null) and post-employment Salary.",
+      "Outlier Capping & Binary Filtering: Capped 972 GPA outliers (>4.0) to 4.00; filtered Target to Employed vs. Unemployed (37,564 rows).",
+      "Feature Encoding & Selection: Ordinal-encoded Education_Level, Language_Proficiency, University_Ranking; binary-encoded Internship; one-hot encoded Field_of_Study."
+    ],
+    "top_features": [
+      {
+        "name": "Language_Proficiency_Encoded",
+        "importance": 28.55
+      },
+      {
+        "name": "Education_Level_Encoded",
+        "importance": 27.04
+      },
+      {
+        "name": "GPA",
+        "importance": 17.28
+      },
+      {
+        "name": "Years_Since_Graduation",
+        "importance": 9.42
+      },
+      {
+        "name": "University_Ranking_Encoded",
+        "importance": 8.7
+      },
+      {
+        "name": "Internship_Encoded",
+        "importance": 6.02
+      },
+      {
+        "name": "Age",
+        "importance": 1.97
+      },
+      {
+        "name": "Field_of_Study_Business",
+        "importance": 0.21
+      }
+    ]
+  },
+  "35k_uni": {
+    "id": "35k_uni",
+    "title": "35K University Graduates Dataset",
+    "file": "raw_graduate_data_35k.csv",
+    "raw_rows": 35450,
+    "raw_cols": 10,
+    "cleaned_rows": 34880,
+    "feature_count": 11,
+    "train_rows": 27904,
+    "test_rows": 6976,
+    "accuracy": 92.45,
+    "precision": 94.01,
+    "recall": 97.23,
+    "f1_score": 95.59,
+    "chart_url": "/charts/35k_rf_charts.png",
+    "cleaning_steps": [
+      "Deduplication & PII Removal: Removed 450 duplicate rows and dropped Student_ID & Full_Name.",
+      "Text Standardization: Standardized 17 inconsistent Degree_Program typos ('bsit', 'B.S. in Information Technology') into 5 clean codes (BSIT, BSCS, BSIS, BSBA, BSED).",
+      "Outlier & Missing Value Treatment: Flagged 180 impossible GPAs (<1.0 or >4.0), dropped 120 rows missing Employment_Status, and imputed remaining nulls with Median/Mode.",
+      "Feature Encoding: Ordinal-encoded Technical_Skills_Level (1\u20133), binary-encoded Internship & Target, one-hot encoded Degree_Program."
+    ],
+    "top_features": [
+      {
+        "name": "Internship_Hours",
+        "importance": 26.02
+      },
+      {
+        "name": "GPA",
+        "importance": 19.85
+      },
+      {
+        "name": "Internship_Encoded",
+        "importance": 19.19
+      },
+      {
+        "name": "Tech_Skills_Encoded",
+        "importance": 16.04
+      },
+      {
+        "name": "Communication_Skills_Score",
+        "importance": 11.05
+      },
+      {
+        "name": "Certifications_Count",
+        "importance": 6.29
+      },
+      {
+        "name": "Degree_BSED",
+        "importance": 0.36
+      },
+      {
+        "name": "Degree_BSBA",
+        "importance": 0.35
+      }
+    ]
+  }
+}

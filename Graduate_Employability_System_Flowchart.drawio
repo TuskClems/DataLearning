@@ -1,0 +1,494 @@
+<mxfile host="app.diagrams.net" modified="2026-11-09T16:30:00.000Z" agent="Antigravity" version="24.0.0" type="device">
+  <diagram id="flowchart-300k" name="1. System Flowchart (300K dataset.csv)">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="bg_layer" value="Phase Backgrounds" parent="0" locked="1" />
+        <mxCell id="1" value="Flowchart" parent="0" />
+
+        <!-- BACKGROUND PHASE FRAMES -->
+        <mxCell id="bg_phase1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#90CDF4;strokeWidth=1.5;dashed=1;arcSize=4;pointerEvents=0;" vertex="1" parent="bg_layer">
+          <mxGeometry x="70" y="155" width="1030" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_phase1" value="PHASE 1:&#xa;DATA COLLECTION&#xa;(300,000 Rows)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EBF8FF;strokeColor=#3182CE;fontColor=#1A365D;fontStyle=1;fontSize=12;align=center;" vertex="1" parent="bg_layer">
+          <mxGeometry x="95" y="180" width="210" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="bg_phase2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#A0AEC0;strokeWidth=1.5;dashed=1;arcSize=3;pointerEvents=0;" vertex="1" parent="bg_layer">
+          <mxGeometry x="70" y="290" width="1030" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_phase2" value="PHASE 2:&#xa;DATA CLEANING &amp;&#xa;PREPROCESSING" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2F7;strokeColor=#4A5568;fontColor=#1A202C;fontStyle=1;fontSize=12;align=center;" vertex="1" parent="bg_layer">
+          <mxGeometry x="95" y="310" width="210" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="bg_phase3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FFF4;strokeColor=#68D391;strokeWidth=1.5;dashed=1;arcSize=3;pointerEvents=0;" vertex="1" parent="bg_layer">
+          <mxGeometry x="70" y="990" width="1030" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_phase3" value="PHASE 3:&#xa;RANDOM FOREST&#xa;MODELING &amp; EVALUATION" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C6F6D5;strokeColor=#2F855A;fontColor=#22543D;fontStyle=1;fontSize=12;align=center;" vertex="1" parent="bg_layer">
+          <mxGeometry x="95" y="1010" width="210" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="bg_phase4" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFF0;strokeColor=#F6E05E;strokeWidth=1.5;dashed=1;arcSize=4;pointerEvents=0;" vertex="1" parent="bg_layer">
+          <mxGeometry x="70" y="1460" width="1030" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_phase4" value="PHASE 4:&#xa;PREDICTION &amp; CAREER&#xa;SUPPORT OUTPUT" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#B7791F;fontColor=#744210;fontStyle=1;fontSize=12;align=center;" vertex="1" parent="bg_layer">
+          <mxGeometry x="95" y="1480" width="210" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- TITLE -->
+        <mxCell id="title" value="Graduate Employability Prediction System using Random Forest&#xa;(Proposed System Flowchart — dataset.csv: 300,000 Rows)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#1A365D;" vertex="1" parent="1">
+          <mxGeometry x="210" y="20" width="720" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- START -->
+        <mxCell id="start" value="Start" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1A365D;strokeColor=#1A365D;fontColor=#FFFFFF;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="500" y="85" width="140" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- PHASE 1 -->
+        <mxCell id="data_input" value="Load Raw Graduate Dataset (dataset.csv: 300,000 Rows, 15 Columns)&#xa;(GPA, Internship_Experience, Language_Proficiency, Education_Level,&#xa;Field_of_Study, University_Ranking, Age, Employment_Status)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#EBF8FF;strokeColor=#3182CE;fontColor=#1A365D;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="360" y="175" width="420" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- PHASE 2 -->
+        <mxCell id="inspect_data" value="1. Initial Data Inspection &amp; Deduplication Check&#xa;(Scan 300,000 records for duplicate rows &amp; post-outcome leakage columns)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A5568;fontColor=#1A202C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="310" width="380" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dec_dup" value="Duplicate or Leakage&#xa;Columns Present?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#D69E2E;fontColor=#744210;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="410" width="220" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rem_dup" value="Remove 3 Duplicate Rows&#xa;&amp; Drop Post-Outcome 'Salary' Column&#xa;(299,997 rows remaining)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FED7D7;strokeColor=#C53030;fontColor=#742A2A;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="790" y="422.5" width="270" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="check_missing" value="2. Missing &amp; Null Value Inspection&#xa;(Check all columns for NaN values; 'Job_Sector' has 143,353 nulls / 47.8%)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A5568;fontColor=#1A202C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="550" width="380" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dec_missing" value="Missing or Null&#xa;Values Present?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#D69E2E;fontColor=#744210;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="645" width="220" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="handle_missing" value="Drop High-Null 'Job_Sector' Column&#xa;(47.8% Missing) &amp; Impute Remaining&#xa;Numerical/Categorical Nulls" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEEBC8;strokeColor=#DD6B20;fontColor=#7B341E;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="790" y="657.5" width="270" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="outlier_std" value="3. Outlier Handling &amp; Target Standardization&#xa;(Cap 5,607 GPA outliers &gt; 4.0 to 4.00; filter Target to Employed vs. Unemployed = 225,382 rows)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A5568;fontColor=#1A202C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="370" y="785" width="400" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="encoding" value="4. Categorical &amp; Ordinal Encoding + Export Cleaned CSV&#xa;(Encode Education_Level, Language_Proficiency, Internship, Field_of_Study -> cleaned_300k_graduates.csv)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6FFFA;strokeColor=#319795;fontColor=#234E52;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="370" y="885" width="400" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- PHASE 3 -->
+        <mxCell id="split_data" value="Split Cleaned Dataset (225,382 Rows, 27 Features)&#xa;(80% Training Set = 180,305 Rows | 20% Testing Set = 45,077 Rows)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F855A;fontColor=#22543D;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1010" width="380" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="train_rf" value="Train Random Forest Classifier (n_estimators=100, max_depth=14)&#xa;(Build Decision Tree Ensemble on 180,305 Training Records)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C6F6D5;strokeColor=#2F855A;fontColor=#22543D;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1105" width="380" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="eval_rf" value="Evaluate Model on 45,077 Unseen Test Graduates&#xa;(Test Accuracy = 90.36%, F1-Employed = 0.93, F1-Unemployed = 0.86)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F855A;fontColor=#22543D;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1210" width="380" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dec_perf" value="Is Model Accuracy&#xa;Acceptable? (90.36%)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#D69E2E;fontColor=#744210;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="1310" width="220" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tune_rf" value="Tune Hyperparameters&#xa;(n_estimators, max_depth,&#xa;min_samples_split)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEEBC8;strokeColor=#DD6B20;fontColor=#7B341E;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="95" y="1322.5" width="240" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- PHASE 4 -->
+        <mxCell id="feat_imp" value="Extract Key Employability Factors (Feature Importance)&#xa;1. Language Proficiency (27.9%) | 2. Education Level (27.4%) | 3. GPA (16.6%) | 4. Internship" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#B7791F;fontColor=#744210;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="370" y="1480" width="400" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pred_out" value="Output Classification Prediction:&#xa;Graduate Employed (1) vs. Unemployed (0)&#xa;+ Targeted University Career Counseling &amp; Curriculum Insights" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#EBF8FF;strokeColor=#3182CE;fontColor=#1A365D;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="360" y="1580" width="420" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- END -->
+        <mxCell id="end" value="End" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1A365D;strokeColor=#1A365D;fontColor=#FFFFFF;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="500" y="1700" width="140" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- EDGES -->
+        <mxCell id="e1" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="start" target="data_input">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="data_input" target="inspect_data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="inspect_data" target="dec_dup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="Yes" style="rounded=0;html=1;strokeWidth=2;strokeColor=#C53030;fontStyle=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dec_dup" target="rem_dup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="No" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2F855A;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="dec_dup" target="check_missing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="rem_dup" target="check_missing">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="925" y="577.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6b" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="check_missing" target="dec_missing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="Yes" style="rounded=0;html=1;strokeWidth=2;strokeColor=#DD6B20;fontStyle=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dec_missing" target="handle_missing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="No" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2F855A;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="dec_missing" target="outlier_std">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="handle_missing" target="outlier_std">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="925" y="815" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="outlier_std" target="encoding">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="encoding" target="split_data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="split_data" target="train_rf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="train_rf" target="eval_rf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="eval_rf" target="dec_perf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="No" style="rounded=0;html=1;strokeWidth=2;strokeColor=#C53030;fontStyle=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dec_perf" target="tune_rf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="Retrain Model" style="rounded=0;html=1;strokeWidth=2;strokeColor=#DD6B20;fontStyle=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="tune_rf" target="train_rf">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="215" y="1137.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" value="Yes" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2F855A;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="dec_perf" target="feat_imp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="feat_imp" target="pred_out">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pred_out" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="flowchart-50k" name="2. System Flowchart (50K student_career_success.csv)">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="bg_layer_50k" value="Phase Backgrounds" parent="0" locked="1" />
+        <mxCell id="1" value="Flowchart" parent="0" />
+
+        <mxCell id="k_bg1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#90CDF4;strokeWidth=1.5;dashed=1;arcSize=4;pointerEvents=0;" vertex="1" parent="bg_layer_50k">
+          <mxGeometry x="70" y="155" width="1030" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="k_lbl1" value="PHASE 1:&#xa;DATA COLLECTION&#xa;(50,000 Rows)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EBF8FF;strokeColor=#3182CE;fontColor=#1A365D;fontStyle=1;fontSize=12;align=center;" vertex="1" parent="bg_layer_50k">
+          <mxGeometry x="95" y="180" width="210" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_bg2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#A0AEC0;strokeWidth=1.5;dashed=1;arcSize=3;pointerEvents=0;" vertex="1" parent="bg_layer_50k">
+          <mxGeometry x="70" y="290" width="1030" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="k_lbl2" value="PHASE 2:&#xa;DATA CLEANING &amp;&#xa;PREPROCESSING" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF2F7;strokeColor=#4A5568;fontColor=#1A202C;fontStyle=1;fontSize=12;align=center;" vertex="1" parent="bg_layer_50k">
+          <mxGeometry x="95" y="310" width="210" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_bg3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FFF4;strokeColor=#68D391;strokeWidth=1.5;dashed=1;arcSize=3;pointerEvents=0;" vertex="1" parent="bg_layer_50k">
+          <mxGeometry x="70" y="990" width="1030" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="k_lbl3" value="PHASE 3:&#xa;RANDOM FOREST&#xa;MODELING &amp; EVALUATION" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C6F6D5;strokeColor=#2F855A;fontColor=#22543D;fontStyle=1;fontSize=12;align=center;" vertex="1" parent="bg_layer_50k">
+          <mxGeometry x="95" y="1010" width="210" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_bg4" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFF0;strokeColor=#F6E05E;strokeWidth=1.5;dashed=1;arcSize=4;pointerEvents=0;" vertex="1" parent="bg_layer_50k">
+          <mxGeometry x="70" y="1460" width="1030" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="k_lbl4" value="PHASE 4:&#xa;PREDICTION &amp; CAREER&#xa;SUPPORT OUTPUT" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#B7791F;fontColor=#744210;fontStyle=1;fontSize=12;align=center;" vertex="1" parent="bg_layer_50k">
+          <mxGeometry x="95" y="1480" width="210" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_title" value="Graduate Employability Prediction System using Random Forest&#xa;(Proposed System Flowchart — student_career_success_dataset.csv: 50,000 Rows)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#1A365D;" vertex="1" parent="1">
+          <mxGeometry x="180" y="20" width="780" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_start" value="Start" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1A365D;strokeColor=#1A365D;fontColor=#FFFFFF;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="500" y="85" width="140" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_input" value="Load Student Career Success Dataset (50,000 Rows, 29 Columns)&#xa;(CGPA, Programming_Skill, Internships, Communication_Skills,&#xa;Resume_Score, Interview_Score, Major, Placement_Status)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#EBF8FF;strokeColor=#3182CE;fontColor=#1A365D;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="360" y="175" width="420" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_inspect" value="1. Schema Inspection, Deduplication &amp; Leakage Check&#xa;(Check 50,000 rows for duplicates, PII, and post-placement leakage columns)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A5568;fontColor=#1A202C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="310" width="380" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_dec_dup" value="PII or Target Leakage&#xa;Columns Present?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#D69E2E;fontColor=#744210;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="410" width="220" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_rem_dup" value="Drop PII ('Student_ID') &amp; 5 Leakage&#xa;Columns ('Company_Tier', 'Placement_Mode',&#xa;'Starting_Salary_USD', 'Career_Field', etc.)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FED7D7;strokeColor=#C53030;fontColor=#742A2A;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="790" y="422.5" width="270" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_check_miss" value="2. Missing &amp; Null Value Inspection&#xa;(Scan remaining 23 academic &amp; skill columns for missing or empty cells)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A5568;fontColor=#1A202C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="550" width="380" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_dec_miss" value="Missing or Null&#xa;Values Present?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#D69E2E;fontColor=#744210;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="645" width="220" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_imp_miss" value="Impute Numerical Nulls with Median&#xa;&amp; Categorical Nulls with Mode" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEEBC8;strokeColor=#DD6B20;fontColor=#7B341E;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="790" y="657.5" width="270" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_outlier" value="3. Outlier &amp; Boundary Validation&#xa;(Verify CGPA within [0.0, 4.0] and Attendance_Percentage within [0%, 100%])" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A5568;fontColor=#1A202C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="370" y="785" width="400" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_encode" value="4. Ordinal, Binary &amp; One-Hot Encoding + Export Cleaned CSV&#xa;(Encode Academic_Performance, English_Proficiency, Major -> cleaned_50k_career_success.csv)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6FFFA;strokeColor=#319795;fontColor=#234E52;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="370" y="885" width="400" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_split" value="Split Cleaned Dataset (50,000 Rows, 29 Encoded Features)&#xa;(80% Training Set = 40,000 Rows | 20% Testing Set = 10,000 Rows)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F855A;fontColor=#22543D;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1010" width="380" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_train" value="Train Random Forest Classifier (n_estimators=150, max_depth=14)&#xa;(Build Decision Tree Ensemble on 40,000 Student Profiles)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C6F6D5;strokeColor=#2F855A;fontColor=#22543D;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1105" width="380" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_eval" value="Evaluate Model on 10,000 Unseen Test Students&#xa;(Test Accuracy = 81.37%, F1-Placed = 0.89, Recall-Placed = 94%)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F855A;fontColor=#22543D;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1210" width="380" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_dec_perf" value="Is Model Accuracy&#xa;Acceptable? (81.37%)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#D69E2E;fontColor=#744210;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="1310" width="220" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_tune" value="Tune Hyperparameters&#xa;(n_estimators, max_depth,&#xa;min_samples_split)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEEBC8;strokeColor=#DD6B20;fontColor=#7B341E;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="95" y="1322.5" width="240" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_feat" value="Extract Key Employability Factors (Feature Importance)&#xa;1. Resume (13.4%) | 2. Interview (12.0%) | 3. Programming (8.6%) | 4. Internships (7.6%) | 5. CGPA (7.5%)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#B7791F;fontColor=#744210;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="370" y="1480" width="400" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_out" value="Output Classification Prediction:&#xa;Placed / Employed (1) vs. Not Placed / Unemployed (0)&#xa;+ Targeted University Career Counseling &amp; Skill Intervention" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#EBF8FF;strokeColor=#3182CE;fontColor=#1A365D;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="360" y="1580" width="420" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="k_end" value="End" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1A365D;strokeColor=#1A365D;fontColor=#FFFFFF;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="500" y="1700" width="140" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- EDGES -->
+        <mxCell id="ke1" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_start" target="k_input">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke2" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_input" target="k_inspect">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke3" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_inspect" target="k_dec_dup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke4" value="Yes" style="rounded=0;html=1;strokeWidth=2;strokeColor=#C53030;fontStyle=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_dec_dup" target="k_rem_dup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke5" value="No" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2F855A;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_dec_dup" target="k_check_miss">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke6" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_rem_dup" target="k_check_miss">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="925" y="577.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ke6b" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_check_miss" target="k_dec_miss">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke7" value="Yes" style="rounded=0;html=1;strokeWidth=2;strokeColor=#DD6B20;fontStyle=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_dec_miss" target="k_imp_miss">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke8" value="No" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2F855A;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_dec_miss" target="k_outlier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke9" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_imp_miss" target="k_outlier">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="925" y="815" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ke10" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_outlier" target="k_encode">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke11" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_encode" target="k_split">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke12" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_split" target="k_train">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke13" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_train" target="k_eval">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke14" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_eval" target="k_dec_perf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke15" value="No" style="rounded=0;html=1;strokeWidth=2;strokeColor=#C53030;fontStyle=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_dec_perf" target="k_tune">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke16" value="Retrain Model" style="rounded=0;html=1;strokeWidth=2;strokeColor=#DD6B20;fontStyle=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_tune" target="k_train">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="215" y="1137.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ke17" value="Yes" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2F855A;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_dec_perf" target="k_feat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke18" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_feat" target="k_out">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ke19" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k_out" target="k_end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="data-cleaning-detail" name="3. Detailed Data Cleaning Pipeline">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="dc_title" value="Detailed Data Cleaning &amp; Preprocessing Pipeline&#xa;(Graduate Employability Prediction System)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#1A365D;" vertex="1" parent="1">
+          <mxGeometry x="260" y="20" width="650" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dc_raw" value="Raw Graduate Dataset&#xa;────────────────────&#xa;• Academic GPA / CGPA&#xa;• Technical &amp; Soft Skills&#xa;• Internship Experience&#xa;• Degree / Field of Study&#xa;• Employment Status (Target)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#EBF8FF;strokeColor=#3182CE;fontColor=#1A365D;fontStyle=1;fontSize=11;align=left;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="60" y="75" width="240" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dc_step1" value="Step 1: Deduplication &amp; Leakage Filtering&#xa;────────────────────────────────────&#xa;• Remove duplicate survey rows (3 in 300k CSV)&#xa;• Drop PII identifiers (Student_ID) &amp; post-outcome leakage&#xa;  (Salary, Company_Tier, Placement_Mode)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A5568;fontColor=#1A202C;fontSize=11;align=left;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="390" y="105" width="380" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dc_step2" value="Step 2: Missing Value Treatment&#xa;────────────────────────────────────&#xa;• Drop columns with &gt;45% missing values (Job_Sector: 143,353 NaNs)&#xa;• Impute numerical nulls with Median &amp; categorical nulls with Mode&#xa;• Drop records missing the Target outcome label" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEEBC8;strokeColor=#DD6B20;fontColor=#7B341E;fontSize=11;align=left;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="390" y="240" width="380" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dc_step3" value="Step 3: Outlier Capping &amp; Target Standardization&#xa;────────────────────────────────────&#xa;• Detect &amp; cap 5,607 out-of-bounds GPAs (&gt;4.00) to valid [0.0, 4.0]&#xa;• Filter Target ('Employment_Status') to binary Labor Market classes:&#xa;  Employed (1) vs. Unemployed (0) -&gt; 225,382 clean records" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A5568;fontColor=#1A202C;fontSize=11;align=left;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="390" y="375" width="380" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dc_step4" value="Step 4: Feature Encoding (For Random Forest)&#xa;────────────────────────────────────&#xa;• Ordinal Encoding: Education_Level (1–4), Language_Proficiency (1–4),&#xa;  University_Ranking (1–3), Academic_Performance (1–4)&#xa;• Binary &amp; One-Hot Encoding: Internship (1/0), Field_of_Study / Major" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6FFFA;strokeColor=#319795;fontColor=#234E52;fontSize=11;align=left;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="390" y="510" width="380" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dc_step5" value="Step 5: Stratified Partitioning &amp; Export&#xa;────────────────────────────────────&#xa;• Export cleaned dataset to CSV (cleaned_300k_graduates.csv / 50k CSV)&#xa;• Stratified 80% Training / 20% Testing split preserving class ratio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAF5FF;strokeColor=#805AD5;fontColor=#44337A;fontSize=11;align=left;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="390" y="655" width="380" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dc_clean" value="Cleaned &amp; Encoded&#xa;Feature Matrix (X, y)&#xa;────────────────&#xa;Ready for Random Forest&#xa;(90.36% Test Accuracy)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#C6F6D5;strokeColor=#2F855A;fontColor=#22543D;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="860" y="635" width="230" height="130" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dce1" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dc_raw" target="dc_step1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dce2" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="dc_step1" target="dc_step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dce3" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="dc_step2" target="dc_step3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dce4" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="dc_step3" target="dc_step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dce5" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="dc_step4" target="dc_step5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dce6" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2F855A;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="dc_step5" target="dc_clean">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="ipo-conceptual-framework" name="4. Conceptual Framework (IPO Model)">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="ipo_title" value="Conceptual Framework (Input–Process–Output Model)&#xa;Graduate Employability Prediction System" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#1A365D;" vertex="1" parent="1">
+          <mxGeometry x="250" y="30" width="670" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ipo_in_box" value="INPUT" style="swimlane;whiteSpace=wrap;html=1;fillColor=#EBF8FF;strokeColor=#3182CE;fontStyle=1;fontSize=14;fontColor=#1A365D;startSize=35;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="120" width="300" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ipo_in_text" value="Historical Graduate Dataset&#xa;(50,000 – 300,000 Records):&#xa;&#xa;1. Academic Performance&#xa;   • Cumulative GPA / CGPA&#xa;   • University Ranking / Attendance&#xa;&#xa;2. Skills Profile&#xa;   • Language &amp; Communication Skills&#xa;   • Programming &amp; Problem Solving&#xa;   • Projects, Certifications, Resume&#xa;&#xa;3. Internship Experience&#xa;   • Internship Completion (Yes/No)&#xa;   • Number of Internships&#xa;&#xa;4. Academic Background&#xa;   • Degree Level &amp; Field of Study&#xa;&#xa;5. Employment Outcome (Target)&#xa;   • Employed (1) vs. Unemployed (0)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#1A202C;spacingLeft=15;spacingTop=10;" vertex="1" parent="ipo_in_box">
+          <mxGeometry x="10" y="45" width="280" height="380" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ipo_proc_box" value="PROCESS" style="swimlane;whiteSpace=wrap;html=1;fillColor=#F3FAF7;strokeColor=#2F855A;fontStyle=1;fontSize=14;fontColor=#22543D;startSize=35;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="120" width="300" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ipo_proc_text" value="1. Data Cleaning &amp; Preprocessing&#xa;   • Deduplication &amp; Leakage Removal&#xa;   • High-Null Column &amp; Missing Handling&#xa;   • GPA Outlier Capping ([0.0, 4.0])&#xa;   • Ordinal &amp; One-Hot Encoding&#xa;&#xa;2. Dataset Partitioning&#xa;   • Stratified 80% Train / 20% Test Split&#xa;&#xa;3. Random Forest Classification&#xa;   • Bootstrap Aggregation (Bagging)&#xa;   • Multi-Tree Construction &amp; Voting&#xa;   • Hyperparameter Optimization&#xa;&#xa;4. Model Validation&#xa;   • Accuracy (90.36% / 81.37%),&#xa;     Precision, Recall, F1, Confusion Matrix" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#1A202C;spacingLeft=15;spacingTop=10;" vertex="1" parent="ipo_proc_box">
+          <mxGeometry x="10" y="45" width="280" height="380" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ipo_out_box" value="OUTPUT" style="swimlane;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B7791F;fontStyle=1;fontSize=14;fontColor=#744210;startSize=35;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="120" width="300" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ipo_out_text" value="Graduate Employability&#xa;Prediction System:&#xa;&#xa;1. Classification Prediction&#xa;   • Employed (1) or Unemployed (0)&#xa;     status after graduation&#xa;&#xa;2. Key Employability Factors&#xa;   • Ranked Feature Importance&#xa;     (Language/Skills, Education Level,&#xa;     GPA, Internship Experience)&#xa;&#xa;3. University Decision Support&#xa;   • Early intervention for at-risk&#xa;     graduating students&#xa;   • Targeted career counseling&#xa;   • Data-driven curriculum &amp;&#xa;     program improvements" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#1A202C;spacingLeft=15;spacingTop=10;" vertex="1" parent="ipo_out_box">
+          <mxGeometry x="10" y="45" width="280" height="380" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ipo_e1" style="rounded=0;html=1;strokeWidth=3;strokeColor=#2D3748;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="ipo_in_box" target="ipo_proc_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ipo_e2" style="rounded=0;html=1;strokeWidth=3;strokeColor=#2D3748;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="ipo_proc_box" target="ipo_out_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ipo_feedback" value="Feedback Loop (Continuous Model Retraining &amp; Curriculum Refinement)" style="rounded=0;html=1;strokeWidth=2;strokeColor=#718096;dashed=1;fontStyle=1;fontSize=11;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ipo_out_box" target="ipo_in_box">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="970" y="630" />
+              <mxPoint x="210" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
