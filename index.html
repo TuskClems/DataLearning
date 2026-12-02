@@ -477,10 +477,10 @@
 
     async function init() {
       try {
-        const res = await fetch("models/rf_browser_models.json");
+        const res = await fetch("models/rf_browser_models.json?v=2", { cache: "no-store" });
         const data = await res.json();
-        metadata = data.metadata;
-        browserModel = data.model;
+        metadata = (data.metadata && data.metadata["50k_kaggle"]) ? data.metadata["50k_kaggle"] : data.metadata;
+        browserModel = (data.models && data.models["50k_kaggle"]) ? data.models["50k_kaggle"] : data.model;
         renderInfo();
         runPrediction();
       } catch (err) {
