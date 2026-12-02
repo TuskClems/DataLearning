@@ -189,6 +189,24 @@
       display: inline-block; font-size: 0.75rem; font-weight: 700;
       padding: 3px 10px; border-radius: 999px; background: #dbeafe; color: #1e40af;
     }
+
+    /* Documentation Tab Styles */
+    .doc-section { margin-bottom: 22px; }
+    .doc-section h3 { font-size: 1rem; color: var(--primary); margin-bottom: 10px; }
+    .doc-section p { font-size: 0.9rem; color: #334155; margin-bottom: 10px; }
+    .doc-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-top: 8px; }
+    .doc-table th, .doc-table td {
+      border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top;
+    }
+    .doc-table th { background: #f8fafc; color: var(--primary); font-weight: 700; }
+    .doc-table a { color: var(--primary-light); font-weight: 600; text-decoration: none; }
+    .doc-table a:hover { text-decoration: underline; }
+    .badge-kaggle { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; background: #e0f2fe; color: #0369a1; }
+    .badge-synth { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; background: #fef3c7; color: #92400e; }
+    .ethics-box {
+      background: #eff6ff; border-left: 4px solid var(--primary-light);
+      padding: 14px 16px; border-radius: 0 10px 10px 0; font-size: 0.88rem; color: #1e3a8a;
+    }
     footer { text-align: center; color: var(--muted); font-size: 0.82rem; padding: 12px 0 28px; }
   </style>
 </head>
@@ -210,6 +228,7 @@
     <div class="nav-inner">
       <button class="tab-btn active" id="tab-predict-btn" onclick="switchTab('predict')">Live Employability Predictor</button>
       <button class="tab-btn" id="tab-analytics-btn" onclick="switchTab('analytics')">Data Cleaning &amp; Model Analytics</button>
+      <button class="tab-btn" id="tab-docs-btn" onclick="switchTab('docs')">Documentation &amp; Sources</button>
     </div>
   </nav>
 
@@ -429,6 +448,76 @@
         <img id="analytics-chart" class="chart-img" src="50k_kaggle_rf_charts.png" alt="Random Forest Evaluation Charts" />
       </div>
     </section>
+
+    <!-- TAB 3: DOCUMENTATION & SOURCES -->
+    <section id="tab-docs" class="tab-panel">
+      <div class="card doc-section">
+        <div class="card-header">
+          <h2>1. Project Overview &amp; Proposal Alignment</h2>
+        </div>
+        <p><strong>Proposed Project Title:</strong> Graduate Employability Prediction System</p>
+        <p><strong>Group Members:</strong> Joshua Agusan, Jolina Ramao, Tristan Amiel Clemen, Julianna Alasan, Edzel Auditor</p>
+        <p><strong>Problem Statement:</strong> Universities often struggle to analyze historical graduate employment data and identify the key factors affecting employability. This system uses a <strong>Random Forest Classifier</strong> to predict whether a graduate will be <strong>Employed (1)</strong> or <strong>Unemployed (0)</strong> based on academic performance (GPA), skills, internship experience, and degree program — enabling early interventions, targeted career counseling, and data-driven curriculum improvements.</p>
+      </div>
+
+      <div class="card doc-section">
+        <div class="card-header">
+          <h2>2. Dataset Sources, Provenance &amp; Transparency</h2>
+        </div>
+        <div style="overflow-x:auto;">
+          <table class="doc-table">
+            <thead>
+              <tr>
+                <th>Dataset Name &amp; File</th>
+                <th>Source &amp; Attribution</th>
+                <th>Type / Nature</th>
+                <th>Size (Raw &rarr; Clean)</th>
+                <th>Role in System</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>50K Kaggle Graduates Sample</strong><br/><code>graduates_50k_kaggle.csv</code></td>
+                <td><a href="https://www.kaggle.com/datasets/quackquackrp/international-graduates-employment-dataset" target="_blank" rel="noopener">Kaggle: International Graduates Employment Dataset</a><br/>(Author: <em>quackquackrp</em>)</td>
+                <td><span class="badge-kaggle">Public Kaggle Benchmark</span><br/>Stratified 50,000-row sample from the 300K anonymized/simulated graduate outcomes dataset.</td>
+                <td>50,000 &rarr; 37,564 rows<br/>(Accuracy: <strong>90.38%</strong>)</td>
+                <td>Primary external benchmark; showcases real missing-value removal (47.8% null <code>Job_Sector</code>), leakage removal (<code>Salary</code>), and GPA outlier capping (1,134 rows &gt; 4.0).</td>
+              </tr>
+              <tr>
+                <td><strong>35K University Graduates Dataset</strong><br/><code>raw_graduate_data_35k.csv</code></td>
+                <td>Locally generated via <a href="https://github.com/TuskClems/DataLearning/blob/main/generate_raw_dataset.py" target="_blank" rel="noopener"><code>generate_raw_dataset.py</code></a></td>
+                <td><span class="badge-synth">Synthetic / Simulated</span><br/>Modeled after Philippine university programs (BSIT, BSCS, BSIS, BSBA, BSED).</td>
+                <td>35,450 &rarr; 34,880 rows<br/>(Accuracy: <strong>92.45%</strong>)</td>
+                <td>Demonstrates all 4 proposal features (GPA, Technical &amp; Communication Skills, OJT Hours, Degree Program) plus full Data Cleaning (450 duplicates, 17 degree typos, 180 GPA outliers, missing targets).</td>
+              </tr>
+              <tr>
+                <td><strong>Reference Datasets Evaluated</strong><br/><code>student_career_success_dataset.csv</code><br/><code>Student-Employability-Datasets.xlsx</code></td>
+                <td><a href="https://www.kaggle.com/datasets/mobeenfatimah/student-career-success-prediction-dataset" target="_blank" rel="noopener">Kaggle: Student Career Success (50K)</a> &amp; Philippine Student Employability Dataset (2,982 rows)</td>
+                <td><span class="badge-kaggle">Public Kaggle Datasets</span></td>
+                <td>50,000 rows (81.82%)<br/>2,982 rows (90.12%)</td>
+                <td>Used for comparative benchmarking during dataset selection; the 50K Career Success dataset exhibited ~18% irreducible label noise, motivating adoption of the 90.38% Kaggle sample.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="ethics-box" style="margin-top:16px;">
+          <strong>Data Privacy &amp; Academic Transparency Note:</strong> Individual university graduate tracer records (containing student grades, skills, and employment outcomes) are protected under data privacy regulations (e.g., Philippine Data Privacy Act of 2012 / RA 10173 and FERPA). Therefore, this academic prototype is trained and validated using a <strong>public Kaggle benchmark dataset</strong> and a <strong>simulated university dataset</strong>. In real university deployment, the exact same Data Cleaning and Random Forest pipeline connects directly to the institution's anonymized Career Office / Registrar tracer database.
+        </div>
+      </div>
+
+      <div class="card doc-section">
+        <div class="card-header">
+          <h2>3. Methodology &amp; Repository Artifacts</h2>
+        </div>
+        <ul class="step-list">
+          <li><strong>Phase 1 — Data Collection:</strong> Load raw CSV records containing academic performance (GPA), skills, internship experience, degree program, and employment status.</li>
+          <li><strong>Phase 2 — Data Cleaning &amp; Preprocessing:</strong> Deduplication, PII &amp; target-leakage removal, missing-value handling (dropping high-null columns / missing targets and Median/Mode imputation), GPA outlier capping, text standardization, and ordinal/one-hot feature encoding.</li>
+          <li><strong>Phase 3 — Random Forest Classification:</strong> Stratified 80% Training / 20% Testing split, ensemble training with <code>RandomForestClassifier</code>, hyperparameter tuning (<code>n_estimators</code>, <code>max_depth</code>, <code>min_samples_leaf</code>), and evaluation via Accuracy, Precision, Recall, F1-Score, and Confusion Matrix.</li>
+          <li><strong>Phase 4 — Prediction &amp; Decision Support:</strong> Extract Random Forest Feature Importance to rank employability drivers and generate targeted career counseling recommendations for at-risk students.</li>
+          <li><strong>Source Code &amp; Diagrams:</strong> View the full Python scripts, Draw.io Flowchart (<code>Graduate_Employability_System_Flowchart.drawio</code>), and Proposal PDF on <a href="https://github.com/TuskClems/DataLearning" target="_blank" rel="noopener">GitHub (TuskClems/DataLearning)</a>.</li>
+        </ul>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -500,8 +589,10 @@
     function switchTab(tab) {
       document.getElementById("tab-predict-btn").classList.toggle("active", tab === "predict");
       document.getElementById("tab-analytics-btn").classList.toggle("active", tab === "analytics");
+      document.getElementById("tab-docs-btn").classList.toggle("active", tab === "docs");
       document.getElementById("tab-predict").classList.toggle("active", tab === "predict");
       document.getElementById("tab-analytics").classList.toggle("active", tab === "analytics");
+      document.getElementById("tab-docs").classList.toggle("active", tab === "docs");
     }
 
     function renderDatasetInfo() {
