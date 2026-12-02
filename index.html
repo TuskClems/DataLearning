@@ -201,7 +201,7 @@
         <p>Random Forest Binary Classification (Employed vs. Unemployed) &amp; Data Cleaning Pipeline</p>
       </div>
       <div class="header-badge">
-        Kaggle Dataset &bull; 50,000 Records &bull; 90.38% Accuracy
+        Full Kaggle Dataset &bull; 300,000 Records &bull; 90.48% Accuracy
       </div>
     </div>
   </header>
@@ -218,18 +218,18 @@
     <!-- KPI Strip -->
     <section class="kpi-grid">
       <div class="kpi-card">
-        <div class="kpi-label">Kaggle Dataset Size</div>
-        <div class="kpi-value" id="kpi-rows">50,000</div>
-        <div class="kpi-sub" id="kpi-file">graduates_50k_kaggle.csv</div>
+        <div class="kpi-label">Full Kaggle Dataset</div>
+        <div class="kpi-value" id="kpi-rows">300,000</div>
+        <div class="kpi-sub" id="kpi-file">dataset.csv (Kaggle Full Dataset)</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">Cleaned Binary Records</div>
-        <div class="kpi-value" id="kpi-clean">37,564</div>
-        <div class="kpi-sub" id="kpi-split">80% Train / 20% Test Split</div>
+        <div class="kpi-value" id="kpi-clean">225,382</div>
+        <div class="kpi-sub" id="kpi-split">180,305 Train / 45,077 Test</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">RF Test Accuracy</div>
-        <div class="kpi-value" id="kpi-acc">90.38%</div>
+        <div class="kpi-value" id="kpi-acc">90.48%</div>
         <div class="kpi-sub" id="kpi-f1">Precision / Recall / F1</div>
       </div>
       <div class="kpi-card">
@@ -378,7 +378,7 @@
         <div class="card-header">
           <h2>Model Evaluation Charts (Feature Importance &amp; Confusion Matrix)</h2>
         </div>
-        <img id="analytics-chart" class="chart-img" src="50k_kaggle_rf_charts.png" alt="Random Forest Evaluation Charts" />
+        <img id="analytics-chart" class="chart-img" src="300k_random_forest_charts.png?v=3" alt="Random Forest Evaluation Charts" />
       </div>
     </section>
 
@@ -410,11 +410,11 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>International Graduates Employment Dataset (50K Stratified Sample)</strong><br/><code>graduates_50k_kaggle.csv</code></td>
+                <td><strong>International Graduates Employment Dataset (Full Dataset)</strong><br/><code>dataset.csv</code></td>
                 <td><a href="https://www.kaggle.com/datasets/quackquackrp/international-graduates-employment-dataset" target="_blank" rel="noopener">Kaggle: International Graduates Employment Dataset</a><br/>(Author: <em>quackquackrp</em>)</td>
-                <td><span class="badge-kaggle">External Public Kaggle Dataset</span><br/>Stratified 50,000-row sample from the 300,000-row public Kaggle benchmark dataset.</td>
-                <td>50,000 &rarr; 37,564 binary rows<br/>(RF Accuracy: <strong>90.38%</strong>)</td>
-                <td><strong>Primary Active Dataset:</strong> Meets the 30k–50k requirement and demonstrates real Data Cleaning — dropping 47.8% null <code>Job_Sector</code> (23,893 nulls), removing post-outcome <code>Salary</code> leakage, capping 1,134 GPA outliers (&gt;4.0), and filtering target classes to Employed vs. Unemployed.</td>
+                <td><span class="badge-kaggle">External Public Kaggle Dataset</span><br/>Complete, unmodified 300,000-row public Kaggle benchmark dataset.</td>
+                <td>300,000 &rarr; 225,382 binary rows<br/>(RF Accuracy: <strong>90.48%</strong>)</td>
+                <td><strong>Primary Active Dataset:</strong> Trained on 180,305 records and tested on 45,077 unseen graduates. Demonstrates full Data Cleaning — removing 3 duplicates, dropping 47.8% null <code>Job_Sector</code> (143,353 nulls), removing post-outcome <code>Salary</code> leakage, capping 5,607 GPA outliers (&gt;4.0), and filtering target classes to Employed vs. Unemployed.</td>
               </tr>
               <tr>
                 <td><strong>Secondary Reference Datasets Evaluated</strong><br/><code>student_career_success_dataset.csv</code><br/><code>Student-Employability-Datasets.xlsx</code></td>
@@ -436,9 +436,9 @@
           <h2>3. Methodology &amp; Repository Artifacts</h2>
         </div>
         <ul class="step-list">
-          <li><strong>Phase 1 — Data Collection:</strong> Load 50,000 raw graduate records from Kaggle (<code>graduates_50k_kaggle.csv</code>) containing GPA, Education Level, Field of Study, Language/Communication Proficiency, Internship Experience, University Ranking, Age, Years Since Graduation, and Employment Status.</li>
-          <li><strong>Phase 2 — Data Cleaning &amp; Preprocessing:</strong> Deduplication, dropping high-null columns (<code>Job_Sector</code>: 47.8% missing) and post-employment leakage (<code>Salary</code>), capping 1,134 out-of-bounds GPAs (&gt;4.0) to 4.00, filtering the target to binary labor-market outcomes (<code>Employed</code> = 1 vs. <code>Unemployed</code> = 0), and ordinal/one-hot encoding.</li>
-          <li><strong>Phase 3 — Random Forest Classification:</strong> Stratified 80% Training (30,051 rows) / 20% Testing (7,513 rows) split, ensemble training with <code>RandomForestClassifier</code>, hyperparameter tuning, and evaluation via Accuracy (90.38%), Precision, Recall, F1-Score, and Confusion Matrix.</li>
+          <li><strong>Phase 1 — Data Collection:</strong> Load all 300,000 raw graduate records from Kaggle (<code>dataset.csv</code>) containing GPA, Education Level, Field of Study, Language/Communication Proficiency, Internship Experience, University Ranking, Age, Years Since Graduation, and Employment Status.</li>
+          <li><strong>Phase 2 — Data Cleaning &amp; Preprocessing:</strong> Remove 3 duplicate records, drop high-null columns (<code>Job_Sector</code>: 143,353 missing / 47.8%) and post-employment leakage (<code>Salary</code>), cap 5,607 out-of-bounds GPAs (&gt;4.0) to 4.00, filter the target to binary labor-market outcomes (<code>Employed</code> = 1 vs. <code>Unemployed</code> = 0 -> 225,382 rows), and apply ordinal/one-hot encoding.</li>
+          <li><strong>Phase 3 — Random Forest Classification:</strong> Stratified 80% Training (180,305 rows) / 20% Testing (45,077 rows) split, ensemble training with <code>RandomForestClassifier</code>, hyperparameter tuning, and evaluation via Accuracy (90.48%), Precision, Recall, F1-Score, and Confusion Matrix.</li>
           <li><strong>Phase 4 — Prediction &amp; Decision Support:</strong> Extract Random Forest Feature Importance to rank employability drivers and generate targeted career counseling recommendations for at-risk students.</li>
           <li><strong>Source Code &amp; Diagrams:</strong> View the Python scripts, Draw.io System Flowchart (<code>Graduate_Employability_System_Flowchart.drawio</code>), and Proposal PDF on <a href="https://github.com/TuskClems/DataLearning" target="_blank" rel="noopener">GitHub (TuskClems/DataLearning)</a>.</li>
         </ul>
@@ -477,7 +477,7 @@
 
     async function init() {
       try {
-        const res = await fetch("models/rf_browser_models.json?v=2", { cache: "no-store" });
+        const res = await fetch("models/rf_browser_models.json?v=3", { cache: "no-store" });
         const data = await res.json();
         metadata = (data.metadata && data.metadata["50k_kaggle"]) ? data.metadata["50k_kaggle"] : data.metadata;
         browserModel = (data.models && data.models["50k_kaggle"]) ? data.models["50k_kaggle"] : data.model;
