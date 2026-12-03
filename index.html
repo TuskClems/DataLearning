@@ -235,6 +235,19 @@
       font-family: 'Segoe UI', system-ui, sans-serif;
       font-size: 0.95rem;
     }
+    .error-banner {
+      display: none;
+      background: #fee2e2;
+      border: 1px solid #f87171;
+      border-left: 4px solid #dc2626;
+      color: #991b1b;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      margin-bottom: 14px;
+    }
+    .error-banner ul { margin-left: 18px; margin-top: 4px; }
+    .field input.invalid { border-color: #dc2626; background: #fef2f2; }
     footer { text-align: center; color: var(--muted); font-size: 0.82rem; padding: 12px 0 28px; }
   </style>
 </head>
@@ -298,7 +311,8 @@
             </div>
           </div>
 
-          <form id="form-kaggle" onsubmit="submitPrediction(event)">
+          <div id="validation-error" class="error-banner" role="alert"></div>
+          <form id="form-kaggle" novalidate onsubmit="submitPrediction(event)">
             <div class="form-grid">
               <div class="field">
                 <label>GPA (0.00 – 4.00)</label>
@@ -420,11 +434,25 @@
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" style="margin-bottom:22px;">
         <div class="card-header">
           <h2>Model Evaluation Charts (Feature Importance &amp; Confusion Matrix)</h2>
         </div>
         <img id="analytics-chart" class="chart-img" src="300k_random_forest_charts.png?v=3" alt="Random Forest Evaluation Charts" />
+      </div>
+
+      <div class="card" style="margin-bottom:22px;">
+        <div class="card-header">
+          <h2>Per-Class Metrics &amp; Baseline Comparison (Random Forest 90.35% vs. Logistic Regression 85.42%)</h2>
+        </div>
+        <img class="chart-img" src="pit_classification_metrics.png" alt="Per-Class Classification Metrics and Baseline Comparison" />
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Learning Curve (Training vs. Cross-Validation Accuracy)</h2>
+        </div>
+        <img class="chart-img" src="pit_learning_curve.png" alt="Random Forest Learning Curve" />
       </div>
     </section>
 
@@ -720,8 +748,39 @@
     function runPrediction() {
       if (!browserModel) return;
       const form = document.getElementById("form-kaggle");
+      const errBox = document.getElementById("validation-error");
       const raw = {};
       for (const [k, v] of new FormData(form).entries()) raw[k] = v;
+
+      // Clear previous validation states
+      ["GPA", "Years_Since_Graduation", "Age"].forEach(name => {
+        if (form.elements[name]) form.elements[name].classList.remove("invalid");
+      });
+
+      // Strict Input Validation & Error Handling (Rubric 2: System Reliability)
+      const errors = [];
+      const gpaVal = Number(raw.GPA);
+      const yrsVal = Number(raw.Years_Since_Graduation);
+      const ageVal = Number(raw.Age);
+
+      if (raw.GPA === "" || Number.isNaN(gpaVal) || gpaVal < 0.0 || gpaVal > 4.0) {
+        errors.push("GPA must be a valid number between 0.00 and 4.00.");
+        form.elements["GPA"].classList.add("invalid");
+      }
+      if (raw.Years_Since_Graduation === "" || Number.isNaN(yrsVal) || yrsVal < 0 || yrsVal > 15) {
+        errors.push("Years Since Graduation must be between 0 and 15.");
+        form.elements["Years_Since_Graduation"].classList.add("invalid");
+      }
+      if (raw.Age === "" || Number.isNaN(ageVal) || ageVal < 18 || ageVal > 55) {
+        errors.push("Age must be a valid number between 18 and 55.");
+        form.elements["Age"].classList.add("invalid");
+      }
+      if (errors.length > 0) {
+        errBox.innerHTML = "<strong>Invalid Input Detected:</strong><ul>" + errors.map(e => `<li>${e}</li>`).join("") + "</ul>";
+        errBox.style.display = "block";
+        return;
+      }
+      errBox.style.display = "none";
 
       const eduMap = { "Diploma": 1, "Bachelor's": 2, "Master's": 3, "PhD": 4 };
       const langMap = { "Basic": 1, "Intermediate": 2, "Advanced": 3, "Fluent": 4 };
@@ -729,13 +788,13 @@
       const internMap = { "No": 0, "Yes": 1 };
 
       const row = {
-        GPA: Math.min(4.0, Math.max(0.0, parseFloat(raw.GPA))),
+        GPA: gpaVal,
         Internship_Encoded: internMap[raw.Internship_Experience] ?? 1,
         Education_Level_Encoded: eduMap[raw.Education_Level] ?? 2,
         Language_Proficiency_Encoded: langMap[raw.Language_Proficiency] ?? 3,
         University_Ranking_Encoded: rankMap[raw.University_Ranking] ?? 2,
-        Age: parseFloat(raw.Age),
-        Years_Since_Graduation: parseFloat(raw.Years_Since_Graduation)
+        Age: ageVal,
+        Years_Since_Graduation: yrsVal
       };
       row["Field_of_Study_" + raw.Field_of_Study] = 1;
 

@@ -1,0 +1,14 @@
+{
+  "random_forest": {
+    "accuracy": 90.35,
+    "macro_f1": 89.41,
+    "employed_f1": 92.57,
+    "unemployed_f1": 86.24
+  },
+  "logistic_regression": {
+    "accuracy": 85.42,
+    "macro_f1": 82.39,
+    "employed_f1": 89.69,
+    "unemployed_f1": 75.1
+  }
+}

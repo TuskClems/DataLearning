@@ -491,4 +491,96 @@
       </root>
     </mxGraphModel>
   </diagram>
+
+  <diagram id="system-architecture" name="5. System Architecture (Figure 4)">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="arch_bg" value="Architecture Layers" parent="0" locked="1" />
+        <mxCell id="1" value="Components" parent="0" />
+
+        <mxCell id="arch_title" value="Figure 4: System Architecture&#xa;Graduate Employability Prediction System (Random Forest + Web Interface)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#1A365D;" vertex="1" parent="1">
+          <mxGeometry x="210" y="20" width="750" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Layer Backgrounds -->
+        <mxCell id="l_user" value="PRESENTATION LAYER (CLIENT)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EBF8FF;strokeColor=#3182CE;dashed=1;verticalAlign=top;fontStyle=1;fontSize=11;fontColor=#1A365D;spacingTop=8;" vertex="1" parent="arch_bg">
+          <mxGeometry x="40" y="95" width="260" height="540" as="geometry" />
+        </mxCell>
+        <mxCell id="l_app" value="WEB APPLICATION &amp; VALIDATION LAYER" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FFF4;strokeColor=#2F855A;dashed=1;verticalAlign=top;fontStyle=1;fontSize=11;fontColor=#22543D;spacingTop=8;" vertex="1" parent="arch_bg">
+          <mxGeometry x="340" y="95" width="380" height="540" as="geometry" />
+        </mxCell>
+        <mxCell id="l_ml" value="ML ENGINE &amp; DATA LAYER" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B7791F;dashed=1;verticalAlign=top;fontStyle=1;fontSize=11;fontColor=#744210;spacingTop=8;" vertex="1" parent="arch_bg">
+          <mxGeometry x="760" y="95" width="360" height="540" as="geometry" />
+        </mxCell>
+
+        <!-- Presentation Layer Nodes -->
+        <mxCell id="a_user" value="University Career Counselors,&#xa;Administrators &amp; Graduating Students&#xa;(Desktop / Mobile Web Browser)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3182CE;fontStyle=1;fontSize=12;fontColor=#1A365D;" vertex="1" parent="1">
+          <mxGeometry x="65" y="160" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="a_ghpages" value="Static Hosting / Cloud Server&#xa;(GitHub Pages HTTPS CDN)&#xa;tuskclems.github.io/DataLearning" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BEE3F8;strokeColor=#2B6CB0;fontStyle=1;fontSize=11;fontColor=#1A365D;" vertex="1" parent="1">
+          <mxGeometry x="65" y="450" width="210" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- Web App Layer Nodes -->
+        <mxCell id="a_form" value="1. Interactive Web Interface (HTML/CSS/JS)&#xa;• Graduate Profile Input Form (GPA, Skills, Internship, Field)&#xa;• Strict Input Validation &amp; Error Handling&#xa;  (Rejects out-of-range GPA, Age, Years)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F855A;fontSize=11;fontColor=#1A202C;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="370" y="150" width="320" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="a_prep" value="2. Real-Time Input Preprocessor&#xa;• Ordinal Encoding (Education, Language, Ranking)&#xa;• Binary &amp; One-Hot Encoding (Internship, Field)&#xa;• Formats Feature Vector x for Model Inference" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C6F6D5;strokeColor=#2F855A;fontSize=11;fontColor=#22543D;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="370" y="300" width="320" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a_dash" value="3. Prediction &amp; Analytics Dashboard&#xa;• Binary Output: Employed (1) vs. Unemployed (0)&#xa;• Probability Gauge &amp; Risk Level Classification&#xa;• Targeted Career Counseling Recommendations&#xa;• Feature Importance, Learning Curve &amp; Math Tabs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F855A;fontSize=11;fontColor=#1A202C;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="370" y="450" width="320" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- ML & Data Layer Nodes -->
+        <mxCell id="a_rawdb" value="Historical Graduate Dataset&#xa;(Kaggle: dataset.csv — 300,000 Rows)&#xa;• Cleaned via Python/Pandas Pipeline&#xa;• 225,382 Binary Records (80/20 Split)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#EBF8FF;strokeColor=#3182CE;fontSize=11;fontColor=#1A365D;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="135" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="a_train" value="Offline Training Pipeline&#xa;(Python + Scikit-Learn Notebook)&#xa;• Data Cleaning &amp; Outlier Capping&#xa;• Random Forest Training (90.35%–90.48% Acc)&#xa;• Baseline Verification (vs. Logistic Reg. 85.42%)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#B7791F;fontSize=11;fontColor=#744210;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="790" y="295" width="300" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="a_model" value="Serialized Random Forest Model&#xa;(rf_browser_models.json / .joblib)&#xa;• Decision Tree Ensemble (Gini Impurity Splits)&#xa;• Majority Voting &amp; Probability Averaging" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FED7D7;strokeColor=#C53030;fontStyle=1;fontSize=11;fontColor=#742A2A;" vertex="1" parent="1">
+          <mxGeometry x="790" y="455" width="300" height="105" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows -->
+        <mxCell id="ae1" value="Enters Profile" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2D3748;fontStyle=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="a_user" target="a_form">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae2" value="Validated Inputs" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2F855A;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="a_form" target="a_prep">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae3" value="Feature Vector x" style="rounded=0;html=1;strokeWidth=2;strokeColor=#C53030;fontStyle=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="a_prep" target="a_model">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="350" />
+              <mxPoint x="740" y="481" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ae4" value="Prediction + Prob %" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2F855A;fontStyle=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="a_model" target="a_dash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae5" value="Displays Results" style="rounded=0;html=1;strokeWidth=2;strokeColor=#3182CE;fontStyle=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="a_dash" target="a_user">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="510" />
+              <mxPoint x="320" y="310" />
+              <mxPoint x="170" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ae6" style="rounded=0;html=1;strokeWidth=2;strokeColor=#B7791F;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="a_rawdb" target="a_train">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae7" value="Exports Model" style="rounded=0;html=1;strokeWidth=2;strokeColor=#B7791F;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="a_train" target="a_model">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae8" value="Serves App" style="rounded=0;html=1;strokeWidth=2;strokeColor=#2B6CB0;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="a_ghpages" target="a_user">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
 </mxfile>
