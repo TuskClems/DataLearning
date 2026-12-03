@@ -190,6 +190,51 @@
       background: #eff6ff; border-left: 4px solid var(--primary-light);
       padding: 14px 16px; border-radius: 0 10px 10px 0; font-size: 0.88rem; color: #1e3a8a;
     }
+
+    /* Formula Tab Styles */
+    .formula-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+    .formula-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .formula-card h4 { font-size: 0.95rem; color: var(--primary); margin-bottom: 8px; }
+    .formula-card p { font-size: 0.84rem; color: #475569; margin-bottom: 10px; }
+    .math-box {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 12px;
+      font-family: 'Cambria Math', 'Times New Roman', Georgia, serif;
+      font-size: 1.02rem;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      margin: 0 4px;
+    }
+    .frac .num { border-bottom: 1.5px solid #0f172a; padding: 0 6px 2px; font-size: 0.94rem; }
+    .frac .den { padding: 2px 6px 0; font-size: 0.94rem; }
+    .math-result {
+      font-weight: 800;
+      color: var(--success);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 0.95rem;
+    }
     footer { text-align: center; color: var(--muted); font-size: 0.82rem; padding: 12px 0 28px; }
   </style>
 </head>
@@ -210,6 +255,7 @@
     <div class="nav-inner">
       <button class="tab-btn active" id="tab-predict-btn" onclick="switchTab('predict')">Live Employability Predictor</button>
       <button class="tab-btn" id="tab-analytics-btn" onclick="switchTab('analytics')">Data Cleaning &amp; Model Analytics</button>
+      <button class="tab-btn" id="tab-formulas-btn" onclick="switchTab('formulas')">Formulas &amp; Math</button>
       <button class="tab-btn" id="tab-docs-btn" onclick="switchTab('docs')">Documentation &amp; Sources</button>
     </div>
   </nav>
@@ -382,7 +428,139 @@
       </div>
     </section>
 
-    <!-- TAB 3: DOCUMENTATION & SOURCES -->
+    <!-- TAB 3: FORMULAS & MATH -->
+    <section id="tab-formulas" class="tab-panel">
+      <div class="card doc-section">
+        <div class="card-header">
+          <h2>1. Confusion Matrix Breakdown (20% Test Set = 45,077 Unseen Graduates)</h2>
+        </div>
+        <p>Every evaluation metric below is calculated directly from the Random Forest test predictions on <strong>45,077</strong> unseen graduates from the 300K Kaggle dataset:</p>
+        <div style="overflow-x:auto;">
+          <table class="doc-table">
+            <thead>
+              <tr>
+                <th>Actual &darr; / Predicted &rarr;</th>
+                <th>Predicted Unemployed (0)</th>
+                <th>Predicted Employed (1)</th>
+                <th>Row Total</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Actual Unemployed (0)</strong></td>
+                <td style="background:#dcfce7;"><strong>TN = 13,735</strong> (30.5%) &mdash; Correctly flagged Unemployed</td>
+                <td style="background:#fee2e2;"><strong>FP = 13</strong> (0.03%) &mdash; False Alarm</td>
+                <td><strong>13,748</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Actual Employed (1)</strong></td>
+                <td style="background:#fee2e2;"><strong>FN = 4,278</strong> (9.5%) &mdash; Missed Employed</td>
+                <td style="background:#dcfce7;"><strong>TP = 27,051</strong> (60.0%) &mdash; Correctly predicted Employed</td>
+                <td><strong>31,329</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card doc-section">
+        <div class="card-header">
+          <h2>2. Evaluation Metric Formulas (How We Got 90.48% Accuracy)</h2>
+        </div>
+        <div class="formula-grid">
+          <div class="formula-card">
+            <h4>Accuracy (Overall Correctness)</h4>
+            <p>Percentage of all test graduates classified correctly (both Employed and Unemployed).</p>
+            <div class="math-box">
+              <span>Accuracy =</span>
+              <span class="frac"><span class="num">TP + TN</span><span class="den">TP + TN + FP + FN</span></span>
+            </div>
+            <div class="math-box">
+              <span>=</span>
+              <span class="frac"><span class="num">27,051 + 13,735</span><span class="den">45,077</span></span>
+              <span>=</span>
+              <span class="frac"><span class="num">40,786</span><span class="den">45,077</span></span>
+              <span class="math-result">= 90.48%</span>
+            </div>
+          </div>
+
+          <div class="formula-card">
+            <h4>Precision (Positive Predictive Value)</h4>
+            <p>When the model predicts a graduate will be <em>Employed</em>, how often is it right?</p>
+            <div class="math-box">
+              <span>Precision =</span>
+              <span class="frac"><span class="num">TP</span><span class="den">TP + FP</span></span>
+            </div>
+            <div class="math-box">
+              <span>=</span>
+              <span class="frac"><span class="num">27,051</span><span class="den">27,051 + 13</span></span>
+              <span>=</span>
+              <span class="frac"><span class="num">27,051</span><span class="den">27,064</span></span>
+              <span class="math-result">= 99.95%</span>
+            </div>
+          </div>
+
+          <div class="formula-card">
+            <h4>Recall (Sensitivity / True Positive Rate)</h4>
+            <p>Out of all graduates who are actually <em>Employed</em>, how many did the model correctly identify?</p>
+            <div class="math-box">
+              <span>Recall =</span>
+              <span class="frac"><span class="num">TP</span><span class="den">TP + FN</span></span>
+            </div>
+            <div class="math-box">
+              <span>=</span>
+              <span class="frac"><span class="num">27,051</span><span class="den">27,051 + 4,278</span></span>
+              <span>=</span>
+              <span class="frac"><span class="num">27,051</span><span class="den">31,329</span></span>
+              <span class="math-result">= 86.34%</span>
+            </div>
+          </div>
+
+          <div class="formula-card">
+            <h4>F1-Score (Balanced Harmonic Mean)</h4>
+            <p>Combines Precision and Recall into a single balanced performance score.</p>
+            <div class="math-box">
+              <span>F1 = 2 &times;</span>
+              <span class="frac"><span class="num">Precision &times; Recall</span><span class="den">Precision + Recall</span></span>
+            </div>
+            <div class="math-box">
+              <span>= 2 &times;</span>
+              <span class="frac"><span class="num">0.9995 &times; 0.8634</span><span class="den">0.9995 + 0.8634</span></span>
+              <span class="math-result">= 92.65%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card doc-section">
+        <div class="card-header">
+          <h2>3. How Random Forest Solves the Prediction (Core Algorithm Formulas)</h2>
+        </div>
+        <div class="formula-grid">
+          <div class="formula-card">
+            <h4>A. Gini Impurity (How Each Tree Splits Features)</h4>
+            <p>At every node (e.g., <code>GPA &le; 3.00</code> or <code>Language_Proficiency &ge; Advanced</code>), each Decision Tree measures node purity using Gini Impurity. A value of <strong>0</strong> means a 100% pure group.</p>
+            <div class="math-box">
+              <span>G = 1 &minus; ( p<sub>Employed</sub><sup>2</sup> + p<sub>Unemployed</sub><sup>2</sup> )</span>
+            </div>
+            <p style="margin-bottom:0;"><strong>Split Rule:</strong> Each tree picks the feature threshold that produces the largest <em>Gini Impurity reduction</em> (Information Gain).</p>
+          </div>
+
+          <div class="formula-card">
+            <h4>B. Ensemble Probability Averaging (Bagging &amp; Voting)</h4>
+            <p>Random Forest trains <strong>T</strong> independent Decision Trees on random bootstrap samples of the 180,305 training records and averages their predicted probabilities for any new graduate profile <em>x</em>:</p>
+            <div class="math-box">
+              <span>P(Employed | x) =</span>
+              <span class="frac"><span class="num">1</span><span class="den">T</span></span>
+              <span>&sum;<sub>t=1..T</sub> P<sub>t</sub>(Employed | x)</span>
+            </div>
+            <p style="margin-bottom:0;"><strong>Decision Rule:</strong> If <code>P(Employed | x) &ge; 50%</code> &rarr; <strong>Employed (1)</strong>; else &rarr; <strong>Unemployed (0)</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: DOCUMENTATION & SOURCES -->
     <section id="tab-docs" class="tab-panel">
       <div class="card doc-section">
         <div class="card-header">
@@ -490,7 +668,7 @@
     }
 
     function switchTab(tab) {
-      ["predict", "analytics", "docs"].forEach(t => {
+      ["predict", "analytics", "formulas", "docs"].forEach(t => {
         document.getElementById(`tab-${t}-btn`).classList.toggle("active", t === tab);
         document.getElementById(`tab-${t}`).classList.toggle("active", t === tab);
       });
