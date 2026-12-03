@@ -29,6 +29,7 @@ A machine learning binary classification system that predicts whether a graduate
 ---
 
 ## Project Files
+- `Graduate_Employability_Prediction.ipynb` — **Main All-in-One Jupyter Notebook** (Phases 1–4: Data Collection, Improved Data Cleaning, Random Forest Training/Evaluation at 90.48%, Feature Importance, Confusion Matrix, and Career Counseling Insights — all outputs & charts pre-rendered!).
 - `index.html` — GitHub Pages dashboard running the trained Random Forest ensemble directly in the browser via `models/rf_browser_models.json` (includes Live Predictor, Data Cleaning & Analytics, and Documentation & Sources tabs).
 - `kaggle_300k_graduates_rf.py` & `export_browser_models.py` — Full 300K Data Cleaning, Random Forest training, chart generation, and browser-model export scripts.
 - `300k_random_forest_charts.png` — Feature Importance and Confusion Matrix evaluation chart (90.48% accuracy).
